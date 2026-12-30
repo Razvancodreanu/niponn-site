@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ro">
+<html lang="ro" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark light" />
 <meta name="robots" content="index, follow" />
 <title>Confecții metalice Timișoara — Porți, Balustrade, Scări | Niponn</title>
 <meta name="description" content="Confecții metalice la comandă în Timișoara (hala proprie, Calea Șagului): porți, garduri, balustrade, scări, structuri metalice și sudură. Cere ofertă gratuită." />
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Niponn General Company" />
 <meta property="og:title" content="Confecții metalice Timișoara — Porți, Balustrade, Scări | Niponn" />
-<meta property="og:description" content="Porți metalice, garduri, balustrade, scări și structuri metalice executate pe măsură în hala proprie din Timișoara (zona Calea Șagului). Vezi lucrările reale și cere ofertă." />
+<meta property="og:description" content="Porți metalice, garduri, balustrade, scări și structuri metalice executate pe măsură în hala proprie din Timișoara (zona Calea Șagului). Vezi peste 560 de lucrări reale." />
 <meta property="og:url" content="https://www.niponngeneralcompany.com/" />
 <meta property="og:image" content="https://www.niponngeneralcompany.com/images/exterior/case/C29.jpg" />
 <meta property="og:image:width" content="2016" />
@@ -25,6 +25,16 @@
 <meta name="twitter:title" content="Confecții metalice Timișoara — Niponn General Company" />
 <meta name="twitter:description" content="Porți, garduri, balustrade, scări și structuri metalice executate pe măsură în hala proprie, Calea Șagului, Timișoara." />
 <meta name="twitter:image" content="https://www.niponngeneralcompany.com/images/exterior/case/C29.jpg" />
+
+<!-- Prevent theme flash -->
+<script>
+(function(){
+  try {
+    var saved = localStorage.getItem('niponn_theme');
+    if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+  } catch(e){}
+})();
+</script>
 
 <!-- Schema.org LocalBusiness + WebSite + FAQ -->
 <script type="application/ld+json">
@@ -103,7 +113,7 @@
           "name": "Asigurați măsurătorile, transportul și montajul în Timișoara?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Da. Executăm lucrările în hala proprie și acoperim Timișoara și localitățile învecinate (Dumbrăvița, Giroc, Moșnița Nouă, Ghiroda, Chișoda, Săcălaz și restul județului Timiș)."
+            "text": "Da. Executăm lucrările în hala proprie din zona Calea Șagului și acoperim Timișoara și localitățile învecinate (Dumbrăvița, Giroc, Moșnița Nouă, Ghiroda, Chișoda, Săcălaz și restul județului Timiș)."
           }
         },
         {
@@ -111,7 +121,7 @@
           "name": "Cum sunt protejate lucrările de exterior împotriva ruginii?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fiecare piesă de exterior trece prin curățare, grunduire anticorozivă și vopsire rezistentă la intemperii, cu opțiuni de finisaj adaptate cerințelor proiectului."
+            "text": "Fiecare piesă de exterior trece prin curățare, degresare, grunduire anticorozivă și vopsire rezistentă la intemperii, cu opțiuni de finisaj adaptate cerințelor proiectului."
           }
         },
         {
@@ -130,290 +140,423 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
 
 <style>
-  :root{
-    --bg:#faf8f4; --bg2:#f1ede4; --surface:#ffffff; --surface2:#f6f2ea;
-    --ink:#17191d; --ink2:#4c5158; --ink3:#6d727a;
-    --line:#e3ddd0; --line2:#d5cdbb;
-    --gold:#9b7720; --gold-bright:#c9a23c; --gold-soft:#f3e9cf;
-    --dark:#141518; --dark2:#1d1e22;
-    --green:#1c7045; --green-bg:#e6f3ec;
-    --wa:#1faa55; --wa-hover:#199449;
-    --radius:16px;
-    --shadow-sm:0 4px 16px rgba(20,20,20,.05);
-    --shadow-md:0 14px 36px rgba(20,20,20,.08);
-    --bottom-pad: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  /* Homepage Digital Showroom Additions */
+  .topbar.over-hero{
+    position:fixed;left:0;right:0;top:0;
+    background:transparent;
+    border-bottom-color:rgba(255,255,255,.08);
+    backdrop-filter:none;-webkit-backdrop-filter:none;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#121316; --bg2:#17181c; --surface:#1b1c20; --surface2:#222329;
-      --ink:#f2efe8; --ink2:#c6c3bb; --ink3:#9d9a92;
-      --line:#2e2f36; --line2:#3d3e47;
-      --gold:#d4af37; --gold-bright:#e3c35c; --gold-soft:#2e2a1c;
-      --green:#5ec98d; --green-bg:#1c2e24;
-      --shadow-sm:0 4px 16px rgba(0,0,0,.28);
-      --shadow-md:0 14px 36px rgba(0,0,0,.38);
-    }
+  .topbar.over-hero:not(.scrolled) .brand-text,
+  .topbar.over-hero:not(.scrolled) .topnav a{color:#f5f2eb}
+  .topbar.over-hero:not(.scrolled) .topnav a{color:rgba(245,242,235,.82)}
+  .topbar.over-hero:not(.scrolled) .topnav a:hover{color:#fff}
+  .topbar.over-hero:not(.scrolled) .theme-toggle,
+  .topbar.over-hero:not(.scrolled) .menu-toggle{
+    background:rgba(12,13,18,.48);color:#f5f2eb;border-color:rgba(255,255,255,.22);
+    backdrop-filter:blur(10px);
+  }
+  .topbar.over-hero.scrolled{
+    background:var(--glass);
+    border-bottom-color:var(--line);
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
   }
 
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth;scroll-padding-top:84px}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Montserrat',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.62;padding-bottom:var(--bottom-pad);-webkit-font-smoothing:antialiased}
-  img{max-width:100%;height:auto;display:block}
-  a{color:inherit}
-  button,[role="button"],select,input,textarea,summary{min-height:44px}
-  .skip-link{position:absolute;left:-9999px;top:8px;z-index:200;background:var(--dark);color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
-  .skip-link:focus{left:12px}
-  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15;margin:0}
-  h2{font-size:clamp(26px,4.2vw,38px);font-weight:600;letter-spacing:-.01em}
-  h3{font-size:20px;font-weight:600}
-  p{margin:0}
-  .section{padding:64px 0}
-  @media(max-width:640px){.section{padding:48px 0}}
-  .section-head{max-width:740px;margin-bottom:30px}
-  .section-head p{color:var(--ink2);margin-top:10px;font-size:16px}
-  .label{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-
-  /* Top bar */
-  .topbar{position:sticky;top:0;z-index:80;background:color-mix(in srgb, var(--bg) 90%, transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
-  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
-  .brand-mark{width:40px;height:40px;flex:0 0 40px;border-radius:10px;background:var(--dark);display:flex;align-items:center;justify-content:center;border:1px solid color-mix(in srgb, var(--gold) 40%, transparent);box-shadow:var(--shadow-sm)}
-  .brand-mark svg{width:26px;height:26px}
-  .brand-text{font-family:'Playfair Display',serif;font-weight:700;font-size:18px;letter-spacing:.01em;line-height:1.15;min-width:0}
-  .brand-text small{display:block;font-family:'Montserrat',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:2px}
-  @media(max-width:440px){
-    .brand-mark{width:34px;height:34px;flex-basis:34px}
-    .brand-mark svg{width:22px;height:22px}
-    .brand-text{font-size:15.5px}
-    .brand-text small{font-size:9.5px;letter-spacing:.1em}
+  /* Cinematic Full-Bleed Hero */
+  .cinema-hero{
+    position:relative;
+    min-height:94svh;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:120px 0 42px;
+    overflow:hidden;
+    background:#090a0d;
+    color:#f5f2eb;
   }
-  .topnav{display:none;gap:22px;font-size:14px;font-weight:600;align-items:center}
-  .topnav a{text-decoration:none;color:var(--ink2);padding:10px 2px;transition:color .15s ease;white-space:nowrap}
-  .topnav a:hover{color:var(--ink)}
-  .topbar-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
-  .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);cursor:pointer;padding:0;transition:border-color .15s ease}
-  .menu-toggle:hover{border-color:var(--gold)}
-  .menu-toggle svg{width:22px;height:22px}
-  @media(min-width:940px){
-    .topnav{display:flex}
-    .menu-toggle{display:none}
+  .cinema-bg{
+    position:absolute;inset:0;z-index:0;overflow:hidden;
+  }
+  .cinema-bg img{
+    width:100%;height:100%;object-fit:cover;object-position:center 46%;
+    transform:scale(1.04);
+    animation:heroBreath 18s ease-in-out infinite alternate;
+    filter:brightness(.72) contrast(1.06);
+  }
+  @keyframes heroBreath{
+    from{transform:scale(1.03)}
+    to{transform:scale(1.09)}
+  }
+  @media(prefers-reduced-motion:reduce){.cinema-bg img{animation:none;transform:none}}
+  .cinema-scrim{
+    position:absolute;inset:0;z-index:1;
+    background:
+      linear-gradient(180deg, rgba(8,9,13,.66) 0%, rgba(8,9,13,.22) 38%, rgba(8,9,13,.84) 84%, rgba(8,9,13,.97) 100%),
+      radial-gradient(circle at 18% 72%, rgba(212,175,55,.16), transparent 48%);
+  }
+  .cinema-content{position:relative;z-index:2;width:100%}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+    color:#ebd077;margin-bottom:18px;
+  }
+  .hero-eyebrow::before{content:"";width:28px;height:1px;background:#ebd077}
+  .cinema-hero h1{
+    font-family:'Cormorant Garamond',Georgia,serif;
+    font-size:clamp(42px,6.8vw,82px);
+    font-weight:600;
+    line-height:1.02;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    color:#f7f4ec;
+    text-shadow:0 12px 40px rgba(0,0,0,.38);
+  }
+  .cinema-hero h1 em{font-style:italic;color:#ebd077;font-weight:500}
+  .hero-lead-row{
+    display:grid;gap:24px;margin-top:24px;align-items:end;
+  }
+  @media(min-width:920px){.hero-lead-row{grid-template-columns:1.15fr .85fr;gap:40px}}
+  .hero-lead{
+    font-size:clamp(15.5px,1.4vw,17.5px);
+    color:rgba(244,241,234,.84);
+    max-width:46ch;
+    line-height:1.7;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start}
+  @media(min-width:920px){.hero-actions{justify-content:flex-end}}
+  .btn-glass{
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.26);
+    color:#f7f4ec;
+    backdrop-filter:blur(12px);
+  }
+  .btn-glass:hover{background:rgba(255,255,255,.18);border-color:#ebd077}
+
+  /* Hero Architectural Metrics Bar */
+  .hero-metrics{
+    margin-top:42px;
+    padding-top:22px;
+    border-top:1px solid rgba(255,255,255,.14);
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px 24px;
+  }
+  @media(min-width:780px){.hero-metrics{grid-template-columns:repeat(4,1fr)}}
+  .hmetric strong{
+    display:block;
+    font-family:'Cormorant Garamond',Georgia,serif;
+    font-size:clamp(26px,2.8vw,34px);
+    font-weight:600;
+    color:#ebd077;
+    line-height:1.05;
+  }
+  .hmetric span{
+    display:block;
+    font-size:12.5px;
+    color:rgba(244,241,234,.74);
+    font-weight:500;
+    margin-top:4px;
   }
 
-  /* Mobile drawer */
-  .mobile-nav{display:none;border-top:1px solid var(--line);background:var(--surface);padding:12px 20px 18px}
-  .mobile-nav.open{display:block}
-  .mobile-nav nav{display:grid;gap:4px}
-  .mobile-nav nav a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--ink);padding:11px 8px;border-radius:10px;border-bottom:1px solid color-mix(in srgb, var(--line) 65%, transparent)}
-  .mobile-nav nav a:last-child{border-bottom:none}
-  .mobile-nav nav a:hover{background:var(--surface2)}
-  .mobile-nav-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  /* Signature Ribbon */
+  .sig-strip{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    background:var(--bg2);
+    overflow:hidden;
+    padding:16px 0;
+  }
+  .sig-track{
+    display:flex;gap:32px;white-space:nowrap;width:max-content;
+    animation:ticker 34s linear infinite;
+    font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);
+  }
+  .sig-track span{display:inline-flex;align-items:center;gap:32px}
+  .sig-track span::after{content:"✦";color:var(--gold);font-size:10px}
+  @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.sig-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
 
-  /* Buttons */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;white-space:nowrap;transition:transform .15s ease, opacity .15s ease, box-shadow .15s ease, background .15s ease}
-  .btn:hover{opacity:.94}
-  .btn:active{transform:scale(.98)}
-  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:#141310;box-shadow:0 6px 18px rgba(168,132,42,.22)}
-  .btn-dark{background:var(--dark);color:#f5f1e6;border-color:var(--dark)}
-  @media (prefers-color-scheme: dark){.btn-dark{background:#f2efe8;color:#17191d;border-color:#f2efe8}}
-  .btn-ghost{background:transparent;border-color:var(--line2);color:var(--ink)}
-  .btn-ghost:hover{border-color:var(--gold);background:var(--surface)}
-  .btn-wa{background:var(--wa);color:#fff}
-  .btn-wa:hover{background:var(--wa-hover);opacity:1}
-  .btn-sm{padding:9px 16px;font-size:13.5px;min-height:42px}
-  @media(max-width:440px){.topbar .btn-sm{padding:8px 13px;font-size:13px}}
+  /* Asymmetric Editorial Bento Grid */
+  .bento-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+  @media(min-width:760px){
+    .bento-grid{grid-template-columns:repeat(12,1fr);gap:20px}
+    .bento-7{grid-column:span 7}
+    .bento-5{grid-column:span 5}
+    .bento-6{grid-column:span 6}
+  }
+  .bento-card{
+    position:relative;
+    border-radius:22px;
+    overflow:hidden;
+    min-height:370px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    border:1px solid var(--line);
+    background:#12141a;
+    box-shadow:var(--shadow-sm);
+    transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .25s ease,box-shadow .35s ease;
+  }
+  .bento-card:hover{
+    transform:translateY(-4px);
+    border-color:color-mix(in srgb,var(--gold) 60%,transparent);
+    box-shadow:var(--shadow-md);
+  }
+  .bento-media{position:absolute;inset:0;z-index:0}
+  .bento-media img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .8s cubic-bezier(.22,1,.36,1),filter .4s ease;
+    filter:brightness(.86);
+  }
+  .bento-card:hover .bento-media img{transform:scale(1.06);filter:brightness(.94)}
+  .bento-scrim{
+    position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(8,9,13,.12) 0%,rgba(8,9,13,.38) 46%,rgba(8,9,13,.93) 100%);
+  }
+  .bento-top{
+    position:absolute;top:18px;left:20px;right:20px;z-index:2;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .bento-num{
+    font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;color:rgba(245,242,235,.78);
+  }
+  .bento-pill{
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:6px 12px;border-radius:999px;
+    background:rgba(10,11,14,.68);color:#ebd077;
+    border:1px solid rgba(235,208,119,.28);backdrop-filter:blur(8px);
+  }
+  .bento-body{
+    position:relative;z-index:2;padding:24px 24px 22px;color:#f5f2eb;
+  }
+  .bento-body h3{font-size:clamp(25px,2.5vw,32px);color:#f7f4ec;margin-bottom:8px}
+  .bento-body p{font-size:14.5px;color:rgba(244,241,234,.82);max-width:46ch;margin-bottom:16px}
+  .bento-links{
+    display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;
+    padding-top:12px;border-top:1px solid rgba(255,255,255,.14);
+    font-size:13.5px;font-weight:700;
+  }
+  .bento-links a.primary-link{color:#ebd077;text-decoration:none}
+  .bento-links a.primary-link:hover{text-decoration:underline}
+  .bento-links a.ask-link{color:rgba(245,242,235,.84);text-decoration:none;margin-left:auto}
+  .bento-links a.ask-link:hover{color:#fff}
 
-  /* Hero */
-  .hero{padding:40px 0 36px}
-  .hero-grid{display:grid;gap:28px}
-  @media(min-width:940px){.hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:44px}}
-  .hero h1{font-size:clamp(32px,5.2vw,52px);font-weight:700;letter-spacing:-.015em}
-  .hero h1 em{font-style:normal;color:var(--gold)}
-  .hero .sub{color:var(--ink2);font-size:17px;margin-top:16px;max-width:34em}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-  .hero-facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:13.5px;color:var(--ink2);font-weight:600}
-  .hero-facts span::before{content:"✓ ";color:var(--green);font-weight:800}
-  .hero-photo{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--line)}
-  .hero-photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
-  .hero-photo figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;max-width:calc(100% - 28px);background:rgba(12,12,14,.84);color:#f5f1e6;font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px)}
-  figure{margin:0}
+  /* Interactive Materials & RAL Showroom (Porsche / B&O signature section) */
+  .ral-shell{
+    display:grid;gap:28px;align-items:center;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:26px;
+    padding:24px;
+    box-shadow:var(--shadow-md);
+  }
+  @media(min-width:940px){.ral-shell{grid-template-columns:.92fr 1.08fr;gap:38px;padding:34px}}
+  .ral-swatches{display:grid;gap:10px}
+  .ral-btn{
+    display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+    padding:14px 16px;border-radius:16px;
+    border:1.5px solid var(--line);background:var(--bg);color:var(--ink);
+    cursor:pointer;font-family:inherit;transition:all .2s ease;
+  }
+  .ral-btn:hover{border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
+  .ral-btn.active{
+    border-color:var(--gold);
+    background:var(--gold-soft);
+    box-shadow:0 8px 24px rgba(212,175,55,.12);
+  }
+  .swatch-dot{
+    width:38px;height:38px;flex:0 0 38px;border-radius:50%;
+    border:2px solid rgba(255,255,255,.28);
+    box-shadow:inset 0 2px 6px rgba(255,255,255,.25),0 4px 12px rgba(0,0,0,.3);
+  }
+  .ral-btn strong{display:block;font-size:15px;font-weight:700;color:var(--ink)}
+  .ral-btn small{display:block;font-size:12.5px;color:var(--ink3);margin-top:2px}
+  .ral-stage{display:flex;flex-direction:column;gap:18px}
+  .ral-visual{
+    position:relative;border-radius:20px;overflow:hidden;
+    aspect-ratio:16/10;border:1px solid var(--line);background:#101217;
+  }
+  .ral-visual img{width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform .6s ease}
+  .ral-badge{
+    position:absolute;top:14px;left:14px;
+    background:rgba(10,11,14,.82);color:#ebd077;
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;border:1px solid rgba(235,208,119,.3);backdrop-filter:blur(8px);
+  }
+  .ral-info h3{font-size:28px;margin-bottom:6px}
+  .ral-info p{color:var(--ink2);font-size:15px;margin-bottom:14px}
+  .ral-specs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+  @media(max-width:520px){.ral-specs{grid-template-columns:1fr}}
+  .ral-spec{
+    background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;
+  }
+  .ral-spec span{display:block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+  .ral-spec strong{display:block;font-size:13.5px;color:var(--ink);margin-top:3px}
 
-  /* Trust strip */
-  .trust-strip{margin-top:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-  @media(min-width:760px){.trust-strip{grid-template-columns:repeat(4,1fr);gap:14px}}
-  .trust-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow-sm)}
-  .trust-item strong{display:block;font-family:'Playfair Display',serif;font-size:24px;color:var(--gold);line-height:1.1}
-  .trust-item span{display:block;font-size:13px;color:var(--ink2);font-weight:600;margin-top:4px}
-
-  /* Services */
-  .services{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .svc-grid{display:grid;gap:20px;grid-template-columns:1fr}
-  @media(min-width:640px){.svc-grid{grid-template-columns:1fr 1fr}}
-  @media(min-width:980px){.svc-grid{grid-template-columns:1fr 1fr 1fr}}
-  .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
-  .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:color-mix(in srgb, var(--gold) 45%, var(--line))}
-  .svc-img{overflow:hidden;aspect-ratio:16/10;background:var(--surface2)}
-  .svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
-  .svc:hover .svc-img img{transform:scale(1.04)}
-  .svc-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-  .svc-body p{color:var(--ink2);font-size:14.5px;flex:1}
-  .svc-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:700;padding-top:10px;margin-top:4px;border-top:1px solid var(--line)}
-  .svc-meta .more{color:var(--gold);text-decoration:none;padding:4px 0}
-  .svc-meta .more:hover{text-decoration:underline}
-  .svc-meta .ask{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold-bright);padding:4px 0;transition:color .15s ease}
-  .svc-meta .ask:hover{color:var(--gold)}
-
-  /* Guides strip */
-  .guides-grid{display:grid;gap:16px;grid-template-columns:1fr}
-  @media(min-width:760px){.guides-grid{grid-template-columns:repeat(3,1fr)}}
-  .guide-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow-sm);transition:border-color .18s ease,transform .18s ease}
-  .guide-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-  .guide-card .gtag{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
-  .guide-card h3{font-size:19px;color:var(--ink)}
-  .guide-card p{font-size:14px;color:var(--ink2);flex:1}
-  .guide-card .gread{font-size:13px;font-weight:700;color:var(--gold);margin-top:4px}
-
-  /* Portfolio */
-  .pf-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-  .pf-filter{border:1.5px solid var(--line2);background:var(--surface);color:var(--ink2);border-radius:999px;padding:8px 16px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;transition:all .15s ease}
+  /* Portfolio Lookbook */
+  .pf-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .pf-filter{
+    border:1px solid var(--line2);background:var(--surface);color:var(--ink2);
+    border-radius:999px;padding:9px 18px;font-family:inherit;font-size:13.5px;font-weight:700;
+    cursor:pointer;transition:all .18s ease;
+  }
   .pf-filter:hover{border-color:var(--gold);color:var(--ink)}
-  .pf-filter.active{background:var(--dark);border-color:var(--dark);color:#f5f1e6}
-  @media (prefers-color-scheme: dark){.pf-filter.active{background:var(--gold-bright);border-color:var(--gold-bright);color:#141310}}
+  .pf-filter.active{background:var(--gold);border-color:var(--gold);color:#12110d}
   .pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media(min-width:760px){.pf-grid{grid-template-columns:repeat(3,1fr);gap:16px}}
-  .pf{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--surface2);cursor:pointer;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  @media(min-width:760px){.pf-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+  .pf{
+    position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;
+    background:var(--surface2);cursor:pointer;border:1px solid var(--line);box-shadow:var(--shadow-sm);
+    transition:border-color .2s ease;
+  }
+  .pf:hover{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
   .pf[hidden]{display:none}
-  .pf img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-  .pf:hover img{transform:scale(1.04)}
-  .pf figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 11px;background:linear-gradient(transparent,rgba(10,10,12,.88));color:#fff;font-size:13.5px;font-weight:600;line-height:1.35}
-  .pf figcaption small{display:block;font-weight:500;color:#dfdace;font-size:12px;margin-top:2px}
-  .pf:focus-visible{outline:3px solid var(--gold-bright);outline-offset:2px}
-  .pf .zoom{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(10,10,12,.72);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;backdrop-filter:blur(4px);opacity:.9;transition:opacity .15s ease,transform .15s ease}
-  .pf:hover .zoom,.pf:focus-visible .zoom{opacity:1;transform:scale(1.08)}
-  .pf-hint{font-size:13.5px;color:var(--ink3);font-weight:600;margin-top:10px}
-  .pf-more-bar{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow-sm)}
-  .pf-more-bar p{font-size:14.5px;color:var(--ink2);font-weight:600;margin-bottom:12px}
-  .pf-more-links{display:flex;flex-wrap:wrap;gap:8px}
-  .pf-more-links a{text-decoration:none;font-size:13.5px;font-weight:700;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line2);background:var(--bg);color:var(--ink);transition:border-color .15s ease,color .15s ease}
-  .pf-more-links a:hover{border-color:var(--gold);color:var(--gold)}
+  .pf img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.22,1,.36,1)}
+  .pf:hover img{transform:scale(1.06)}
+  .pf figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;
+    background:linear-gradient(transparent,rgba(8,9,12,.92));
+    color:#f7f4ec;font-size:14px;font-weight:600;line-height:1.35;
+  }
+  .pf figcaption small{display:block;font-weight:500;color:#d6d2c6;font-size:12px;margin-top:2px}
+  .pf .zoom{
+    position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;
+    background:rgba(10,11,14,.74);color:#fff;display:flex;align-items:center;justify-content:center;
+    font-size:16px;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);
+  }
+  .pf-more-bar{
+    margin-top:28px;background:var(--surface);border:1px solid var(--line);
+    border-radius:20px;padding:22px 24px;box-shadow:var(--shadow-sm);
+  }
+  .pf-more-bar p{font-size:15px;color:var(--ink2);font-weight:600;margin-bottom:14px}
+  .pf-more-links{display:flex;flex-wrap:wrap;gap:9px}
+  .pf-more-links a{
+    text-decoration:none;font-size:13px;font-weight:700;padding:9px 15px;border-radius:999px;
+    border:1px solid var(--line2);background:var(--bg);color:var(--ink);
+    transition:border-color .18s ease,color .18s ease,transform .18s ease;
+  }
+  .pf-more-links a:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px)}
 
-  /* Lightbox */
-  .lb{position:fixed;inset:0;z-index:200;background:rgba(8,8,10,.95);display:none;flex-direction:column;padding:14px 14px calc(14px + var(--bottom-pad))}
-  .lb.open{display:flex}
-  .lb-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#f5f1e6;max-width:1100px;width:100%;margin:0 auto}
-  .lb-count{font-size:13.5px;font-weight:700;letter-spacing:.06em;color:#d8d4c8}
-  .lb-close{width:46px;height:46px;min-height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:inherit}
-  .lb-close:hover{background:rgba(255,255,255,.18)}
-  .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;max-width:1100px;width:100%;margin:0 auto}
-  .lb-img-wrap{flex:1;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;height:100%}
-  .lb-img-wrap img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.5)}
-  .lb-nav{flex:0 0 auto;width:46px;height:46px;min-height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:inherit}
-  .lb-nav:hover{background:rgba(255,255,255,.18)}
-  @media(max-width:560px){.lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(10,10,12,.68)} .lb-nav.prev{left:10px} .lb-nav.next{right:10px} .lb-stage{position:relative}}
-  .lb-cap{max-width:1100px;width:100%;margin:12px auto 0;color:#f5f1e6;text-align:center}
-  .lb-cap .t{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:600;line-height:1.25}
-  .lb-cap .s{font-size:14px;color:#c9c5b9;margin-top:3px}
-  .lb-cta{margin-top:12px}
-  body.lb-lock{overflow:hidden}
-
-  /* About / Workshop */
-  .about-section{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .about-grid{display:grid;gap:28px;align-items:center}
-  @media(min-width:900px){.about-grid{grid-template-columns:.95fr 1.05fr;gap:44px}}
-  .about-photo{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-md)}
-  .about-photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
-  .about-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(12,12,14,.82);color:#f5f1e6;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:999px;backdrop-filter:blur(4px)}
-  .about-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
-  .about-list li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink2)}
-  .about-list li::before{content:"✓";flex:0 0 24px;height:24px;border-radius:50%;background:var(--green-bg);color:var(--green);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-top:1px}
+  /* Workshop Editorial Split */
+  .craft-grid{display:grid;gap:32px;align-items:center}
+  @media(min-width:940px){.craft-grid{grid-template-columns:1fr 1.04fr;gap:52px}}
+  .craft-photos{display:grid;gap:14px}
+  .craft-photo-main{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-md)}
+  .craft-photo-main img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .craft-photo-main figcaption{
+    position:absolute;left:14px;bottom:14px;background:rgba(10,11,14,.82);color:#f5f1e6;
+    font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;backdrop-filter:blur(6px);
+  }
+  .about-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+  .about-list li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--ink2)}
+  .about-list li::before{
+    content:"✓";flex:0 0 26px;height:26px;border-radius:50%;
+    background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);
+    display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-top:2px;
+  }
   .about-list strong{color:var(--ink)}
 
-  /* Steps */
+  /* 4-Step Timeline */
   .steps{display:grid;gap:16px;grid-template-columns:1fr}
-  @media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
-  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm)}
-  .step .num{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--gold);line-height:1}
-  .step h3{font-size:16.5px;margin:12px 0 6px;font-family:'Montserrat',sans-serif;font-weight:700}
+  @media(min-width:780px){.steps{grid-template-columns:repeat(4,1fr)}}
+  .step{
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;
+    box-shadow:var(--shadow-sm);position:relative;
+  }
+  .step .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;color:var(--gold);line-height:1}
+  .step h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;font-weight:700;margin:14px 0 8px}
   .step p{color:var(--ink2);font-size:14px}
 
   /* Testimonials */
-  .testi-grid{display:grid;gap:16px;grid-template-columns:1fr}
-  @media(min-width:820px){.testi-grid{grid-template-columns:repeat(3,1fr)}}
-  .testi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow-sm)}
+  .testi-grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:840px){.testi-grid{grid-template-columns:repeat(3,1fr)}}
+  .testi{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;box-shadow:var(--shadow-sm)}
   .testi-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
   .testi .stars{color:var(--gold-bright);letter-spacing:2px;font-size:15px}
-  .testi .tag{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-soft);padding:4px 10px;border-radius:999px}
-  .testi blockquote{margin:12px 0 16px;font-size:14.5px;color:var(--ink);flex:1}
-  .testi footer{font-size:13.5px;color:var(--ink3);font-weight:700}
+  .testi .tag{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-soft);padding:5px 11px;border-radius:999px}
+  .testi blockquote{margin:14px 0 18px;font-size:15px;color:var(--ink);flex:1;line-height:1.68}
+  .testi footer{font-size:13px;color:var(--ink3);font-weight:700;letter-spacing:.03em}
 
-  /* FAQ */
-  .faq-list{display:grid;gap:12px;max-width:860px}
-  .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
-  .faq-item summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;font-size:15.5px;display:flex;align-items:center;justify-content:space-between;gap:14px}
-  .faq-item summary::-webkit-details-marker{display:none}
-  .faq-item summary::after{content:"+";font-size:22px;line-height:1;color:var(--gold);font-weight:600;transition:transform .2s ease}
-  .faq-item[open] summary::after{content:"−"}
-  .faq-item p{padding:0 20px 18px;color:var(--ink2);font-size:14.5px;border-top:1px solid color-mix(in srgb, var(--line) 70%, transparent);padding-top:14px}
+  /* Guides strip */
+  .guides-grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:760px){.guides-grid{grid-template-columns:repeat(3,1fr)}}
+  .guide-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;
+    text-decoration:none;display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow-sm);
+    transition:border-color .2s ease,transform .2s ease;
+  }
+  .guide-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .guide-card .gtag{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .guide-card h3{font-size:24px;color:var(--ink)}
+  .guide-card p{font-size:14px;color:var(--ink2);flex:1}
+  .guide-card .gread{font-size:13px;font-weight:700;color:var(--gold);margin-top:6px}
 
-  /* Form */
-  .form-section{background:var(--bg2);border-top:1px solid var(--line)}
-  .form-grid{display:grid;gap:28px}
-  @media(min-width:920px){.form-grid{grid-template-columns:.9fr 1.1fr;gap:42px;align-items:start}}
-  .contact-lines{display:grid;gap:12px;margin-top:20px}
-  .contact-line{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;box-shadow:var(--shadow-sm)}
-  .contact-line .k{color:var(--ink3);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:2px}
+  /* Visual Configurator & Form */
+  .form-grid{display:grid;gap:30px}
+  @media(min-width:940px){.form-grid{grid-template-columns:.88fr 1.12fr;gap:46px;align-items:start}}
+  .contact-lines{display:grid;gap:12px;margin-top:22px}
+  .contact-line{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 18px;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;box-shadow:var(--shadow-sm);
+  }
+  .contact-line .k{color:var(--ink3);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:2px}
   .contact-line a{font-weight:700;text-decoration:none}
   .contact-line a:hover{color:var(--gold)}
-  form.oferta{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-md)}
+
+  form.oferta{
+    background:var(--surface);border:1px solid var(--line);border-radius:24px;
+    padding:28px;box-shadow:var(--shadow-md);
+  }
+  .cfg-step{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+  .chip-grid{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .chip-btn{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:9px 14px;min-height:42px;border-radius:999px;
+    border:1.5px solid var(--line2);background:var(--bg);color:var(--ink2);
+    font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s ease;
+  }
+  .chip-btn:hover{border-color:var(--gold);color:var(--ink)}
+  .chip-btn.active{background:var(--gold-soft);border-color:var(--gold);color:var(--ink)}
+  .chip-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:inline-block}
+
   .frow{display:grid;gap:14px;grid-template-columns:1fr}
   @media(min-width:560px){.frow.two{grid-template-columns:1fr 1fr}}
   .field{margin-bottom:14px}
-  .field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px}
+  .field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink)}
   .field label .opt{color:var(--ink3);font-weight:500}
-  .field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line2);border-radius:12px;background:var(--surface);color:var(--ink);padding:11px 14px;font:inherit;font-size:15px}
-  .field textarea{min-height:98px;resize:vertical}
+  .field input,.field select,.field textarea{
+    width:100%;border:1.5px solid var(--line2);border-radius:12px;
+    background:var(--bg);color:var(--ink);padding:11px 14px;font:inherit;font-size:15px;
+  }
+  .field textarea{min-height:92px;resize:vertical}
   .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold-bright);outline-offset:1px;border-color:var(--gold)}
   .pills{display:flex;flex-wrap:wrap;gap:8px}
-  .pills label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line2);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px;margin:0}
-  .pills input{accent-color:var(--gold);width:17px;height:17px;min-height:0}
-  .form-actions{display:grid;gap:10px;margin-top:6px}
+  .pills label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:600;cursor:pointer;min-height:42px;margin:0;background:var(--bg)}
+  .pills input{accent-color:var(--gold);width:16px;height:16px;min-height:0}
+  .form-actions{display:grid;gap:10px;margin-top:8px}
   @media(min-width:560px){.form-actions{grid-template-columns:1fr 1fr}}
-  .form-note{font-size:13px;color:var(--ink3);margin-top:12px;text-align:center}
-  .form-error{display:none;background:#fdecec;color:#8c1d1d;border-radius:12px;padding:12px 16px;font-size:14px;font-weight:600;margin-bottom:14px}
-  @media (prefers-color-scheme: dark){.form-error{background:#3a1f1f;color:#f3b8b8}}
+  .form-note{font-size:12.5px;color:var(--ink3);margin-top:12px;text-align:center}
+  .form-error{display:none;background:rgba(220,38,38,.14);color:#fca5a5;border:1px solid rgba(220,38,38,.35);border-radius:12px;padding:12px 16px;font-size:14px;font-weight:600;margin-bottom:14px}
+  [data-theme="light"] .form-error{background:#fdecec;color:#8c1d1d;border-color:#f5c2c2}
   .done{display:none;background:var(--green-bg);border:1.5px solid var(--green);border-radius:14px;padding:16px 18px;margin-top:16px;font-size:14px}
   .done strong{color:var(--green)}
-  .done pre{white-space:pre-wrap;font:inherit;font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0 12px;color:var(--ink2)}
+  .done pre{white-space:pre-wrap;font:inherit;font-size:13px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0 12px;color:var(--ink2)}
   .copy-btn{font-size:13px;padding:8px 14px;min-height:38px}
-
-  /* Final CTA Banner */
-  .cta-banner{background:var(--dark);color:#f5f1e6;border-radius:22px;padding:38px 28px;text-align:center;border:1px solid color-mix(in srgb, var(--gold) 28%, transparent);box-shadow:var(--shadow-md)}
-  .cta-banner h2{color:#f5f1e6}
-  .cta-banner p{color:#ccc8bc;margin:12px auto 0;max-width:36em}
-  .cta-banner .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
-
-  /* Footer */
-  footer.site{padding:36px 0 calc(86px + var(--bottom-pad));text-align:center;color:var(--ink3);font-size:13.5px;border-top:1px solid var(--line)}
-  @media(min-width:760px){footer.site{padding-bottom:calc(40px + var(--bottom-pad))}}
-  footer.site .fname{font-family:'Playfair Display',serif;font-size:21px;color:var(--ink);font-weight:700}
-  .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:14px 0}
-  .footer-links a{text-decoration:none;color:var(--ink2);font-weight:600}
-  .footer-links a:hover{color:var(--gold)}
-
-  /* Floating WhatsApp */
-  .wa-float{position:fixed;right:18px;bottom:calc(18px + var(--bottom-pad));z-index:70;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .18s ease, background .18s ease}
-  .wa-float:hover{transform:scale(1.06);background:var(--wa-hover)}
-  .wa-float svg{width:28px;height:28px;fill:currentColor}
 </style>
 </head>
 <body>
 
 <a class="skip-link" href="#sus">Sari la conținut</a>
 
-<header class="topbar">
+<header class="topbar over-hero" id="siteTopbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#sus">
       <span class="brand-mark" aria-hidden="true">
@@ -433,11 +576,15 @@
       <a href="balustrade-exterioare.html">Balustrade</a>
       <a href="scari.html">Scări</a>
       <a href="structuri-metalice-exterioare.html">Structuri</a>
-      <a href="#portofoliu">Portofoliu</a>
-      <a href="despre.html">Despre hală</a>
+      <a href="#finisaje">Finisaje RAL</a>
+      <a href="despre.html">Hală</a>
     </nav>
 
     <div class="topbar-actions">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Schimbă stilul vizual: Showroom nocturn sau Arhitectural luminos" title="Schimbă stilul vizual">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="tlabel" id="themeLabel">Luminos</span>
+      </button>
       <a class="btn btn-gold btn-sm" href="#oferta">Cere ofertă</a>
       <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Deschide meniul">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
@@ -449,15 +596,16 @@
 
   <div class="mobile-nav" id="mobileNav" aria-label="Meniu mobil">
     <nav>
-      <a href="porti.html">Porți metalice &amp; garduri</a>
-      <a href="balustrade-exterioare.html">Balustrade exterioare</a>
-      <a href="balustrade-interioare.html">Balustrade interioare</a>
-      <a href="scari.html">Scări metalice</a>
-      <a href="structuri-metalice-exterioare.html">Structuri metalice</a>
-      <a href="reparatii.html">Sudură &amp; reparații</a>
-      <a href="despre.html">Despre noi &amp; Hală</a>
+      <a href="porti.html">Porți metalice &amp; garduri (93 poze)</a>
+      <a href="balustrade-exterioare.html">Balustrade exterioare (67 poze)</a>
+      <a href="balustrade-interioare.html">Balustrade interioare (109 poze)</a>
+      <a href="scari.html">Scări metalice (41 poze)</a>
+      <a href="structuri-metalice-exterioare.html">Structuri metalice (121 poze)</a>
+      <a href="reparatii.html">Sudură &amp; reparații (34 poze)</a>
+      <a href="despre.html">Despre noi &amp; Hală (100 poze)</a>
+      <a href="#finisaje">Materiale &amp; Finisaje RAL</a>
       <a href="#ghiduri">Ghiduri utile</a>
-      <a href="#oferta">Formular de ofertă</a>
+      <a href="#oferta">Configurator ofertă</a>
     </nav>
     <div class="mobile-nav-cta">
       <a class="btn btn-ghost btn-sm" href="tel:+40743516823">Sună acum</a>
@@ -468,135 +616,277 @@
 
 <main id="sus">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-        <div>
-          <div class="label">Confecții metalice · Timișoara &amp; Timiș</div>
-          <h1>Confecții metalice în Timișoara — porți, balustrade și structuri <em>făcute să țină</em></h1>
-          <p class="sub">Niponn General Company execută confecții metalice la comandă în hala proprie din Timișoara (zona Calea Șagului, vis-a-vis de Shopping City): porți și garduri, balustrade, scări și structuri metalice pentru case, spații comerciale și hale. Vezi lucrările noastre reale și cere o ofertă gratuită.</p>
-          <div class="hero-cta">
-            <a class="btn btn-gold" href="#oferta">Cere o ofertă gratuită</a>
-            <a class="btn btn-ghost" href="#portofoliu">Vezi lucrările</a>
-          </div>
-          <div class="hero-facts">
-            <span>Peste 10 ani de experiență</span>
-            <span>Hală proprie · Calea Șagului</span>
-            <span>Măsurători &amp; ofertă gratuită</span>
-          </div>
+  <!-- 1. CINEMATIC FULL-BLEED HERO -->
+  <section class="cinema-hero">
+    <div class="cinema-bg" aria-hidden="true">
+      <img src="images/web/hero-poarta-gard.webp" width="1400" height="788" fetchpriority="high" alt="Confecții metalice Timișoara — gard și poartă pietonală modernă cu lamele gri antracit realizate de Niponn General Company" />
+    </div>
+    <div class="cinema-scrim" aria-hidden="true"></div>
+
+    <div class="wrap cinema-content">
+      <div class="hero-eyebrow">Timișoara · Hală proprie Calea Șagului · 10+ ani experiență</div>
+      <h1>Confecții metalice în Timișoara — <em>forjate să reziste</em> generații</h1>
+
+      <div class="hero-lead-row">
+        <p class="hero-lead">Porți metalice și garduri, balustrade, scări și structuri din oțel executate la comandă, fără intermediari, în hala noastră din zona Calea Șagului (vis-a-vis de Shopping City). Fiecare piesă este croită pe cotele reale ale casei sau proiectului tău.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#oferta">Configurează o ofertă</a>
+          <a class="btn btn-glass" href="#portofoliu">Explorează 565+ lucrări</a>
         </div>
-        <figure class="hero-photo">
-          <img src="images/web/hero-poarta-gard.webp" width="1400" height="788" fetchpriority="high" alt="Confecții metalice Timișoara — gard și poartă pietonală modernă cu lamele gri antracit realizate de Niponn General Company" />
-          <figcaption>Lucrare reală — gard și poartă modernă cu lamele antracit</figcaption>
-        </figure>
       </div>
 
-      <div class="trust-strip" aria-label="Repere Niponn General Company">
-        <div class="trust-item"><strong>10+ ani</strong><span>experiență în confecții metalice</span></div>
-        <div class="trust-item"><strong>Hală proprie</strong><span>Calea Șagului, vis-a-vis de Shopping City</span></div>
-        <div class="trust-item"><strong>100% pe măsură</strong><span>model clasic sau modern, după locul tău</span></div>
-        <div class="trust-item"><strong>Timișoara &amp; Timiș</strong><span>măsurători, livrare și montaj local</span></div>
+      <div class="hero-metrics" aria-label="Repere Niponn General Company">
+        <div class="hmetric"><strong>10+ ani</strong><span>experiență continuă în confecții metalice</span></div>
+        <div class="hmetric"><strong>565+ lucrări</strong><span>fotografii reale din portofoliul nostru</span></div>
+        <div class="hmetric"><strong>Hală proprie</strong><span>Calea Șagului, vis-a-vis de Shopping City</span></div>
+        <div class="hmetric"><strong>Timișoara &amp; Timiș</strong><span>măsurători, livrare și montaj la cheie</span></div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICII -->
-  <section class="section services" id="servicii">
+  <!-- SIGNATURE RIBBON -->
+  <div class="sig-strip" aria-hidden="true">
+    <div class="sig-track">
+      <span>Porți culisante &amp; batante</span>
+      <span>Decupaj laser CNC</span>
+      <span>Fier forjat manual</span>
+      <span>Balustrade exterioare &amp; interioare</span>
+      <span>Scări pe vang central &amp; lateral</span>
+      <span>Structuri metalice &amp; terase</span>
+      <span>Sudură de precizie</span>
+      <span>Porți culisante &amp; batante</span>
+      <span>Decupaj laser CNC</span>
+      <span>Fier forjat manual</span>
+      <span>Balustrade exterioare &amp; interioare</span>
+      <span>Scări pe vang central &amp; lateral</span>
+      <span>Structuri metalice &amp; terase</span>
+      <span>Sudură de precizie</span>
+    </div>
+  </div>
+
+  <!-- 2. ASYMMETRIC ARCHITECTURAL BENTO GRID (SERVICII) -->
+  <section class="section" id="servicii">
     <div class="wrap">
-      <div class="section-head">
-        <div class="label">Servicii</div>
-        <h2>Ce facem</h2>
-        <p>Lucrări metalice la comandă, pentru case, spații comerciale, hoteluri și hale. Prețul se stabilește pentru fiecare lucrare în parte, după măsurători — fără prețuri fixe, pentru că nicio lucrare nu seamănă cu alta.</p>
+      <div class="section-head reveal">
+        <div class="label">Arhitectura metalului</div>
+        <h2>Șase domenii, aceeași obsesie pentru precizie</h2>
+        <p>Fiecare lucrare este calculată individual, pe măsurătorile de la fața locului. Alege categoria care te interesează pentru a vedea zeci de lucrări reale și detalii tehnice.</p>
       </div>
-      <div class="svc-grid">
-        <article class="svc">
-          <div class="svc-img">
+
+      <div class="bento-grid">
+        <article class="bento-card bento-7 reveal">
+          <div class="bento-media">
             <img src="images/web/poarta-culisanta-lamele.webp" width="1000" height="750" alt="Poartă metalică culisantă gri antracit cu lamele orizontale realizată în Timișoara" loading="lazy" />
           </div>
-          <div class="svc-body">
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">01</span><span class="bento-pill">93 lucrări</span></div>
+          <div class="bento-body">
             <h3>Porți metalice &amp; garduri</h3>
-            <p>Porți culisante, batante sau pietonale și garduri complete, pe dimensiunile curții tale. Model clasic din fier forjat, cu lamele moderne sau decupaj CNC.</p>
-            <div class="svc-meta"><a class="more" href="porti.html">Vezi pagina Porți →</a><a class="ask" href="#oferta" data-tip="Poartă metalică / gard">Cere ofertă</a></div>
+            <p>Porți culisante, batante sau pietonale și garduri complete — lamele moderne tip jaluzea, decupaj CNC sau fier forjat clasic, pregătite pentru automatizare.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="porti.html">Vezi galeria Porți →</a>
+              <a class="ask-link" href="#oferta" data-tip="Poartă metalică / gard">Cere ofertă</a>
+            </div>
           </div>
         </article>
 
-        <article class="svc">
-          <div class="svc-img">
+        <article class="bento-card bento-5 reveal" style="--d:80ms">
+          <div class="bento-media">
             <img src="images/web/balustrada-ext-terasa.webp" width="1000" height="600" alt="Balustradă exterioară din fier forjat montată pe terasă în Timișoara" loading="lazy" />
           </div>
-          <div class="svc-body">
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">02</span><span class="bento-pill">67 lucrări</span></div>
+          <div class="bento-body">
             <h3>Balustrade exterioare</h3>
-            <p>Pentru terase, balcoane și scări exterioare. Fier forjat, profile moderne sau inox, pregătite și tratate anticoroziv pentru exterior.</p>
-            <div class="svc-meta"><a class="more" href="balustrade-exterioare.html">Vezi Balustrade →</a><a class="ask" href="#oferta" data-tip="Balustradă exterioară">Cere ofertă</a></div>
+            <p>Balcoane, terase, hoteluri și scări exterioare — prinderi sigure fără afectarea hidroizolației și protecție anticorozivă de exterior.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="balustrade-exterioare.html">Vezi Balustrade →</a>
+              <a class="ask-link" href="#oferta" data-tip="Balustradă exterioară">Cere ofertă</a>
+            </div>
           </div>
         </article>
 
-        <article class="svc">
-          <div class="svc-img">
+        <article class="bento-card bento-5 reveal">
+          <div class="bento-media">
             <img src="images/web/scara-int-lemn-inox.webp" width="1000" height="562" alt="Scară metalică interioară cu structură neagră, trepte din lemn și balustradă din inox" loading="lazy" />
           </div>
-          <div class="svc-body">
-            <h3>Scări &amp; balustrade interioare</h3>
-            <p>Scări metalice cu trepte din lemn sau metal și <a href="balustrade-interioare.html" style="color:var(--gold);font-weight:600">balustrade interioare</a> din oțel, fier forjat sau inox, care schimbă complet aspectul casei.</p>
-            <div class="svc-meta"><a class="more" href="scari.html">Vezi Scări →</a><a class="ask" href="#oferta" data-tip="Scară / balustradă interioară">Cere ofertă</a></div>
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">03</span><span class="bento-pill">41 lucrări</span></div>
+          <div class="bento-body">
+            <h3>Scări metalice</h3>
+            <p>Structuri rigide pe vang central sau lateral, fără vibrații, pregătite milimetric pentru trepte din lemn masiv sau metal antiderapant.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="scari.html">Vezi Scări →</a>
+              <a class="ask-link" href="#oferta" data-tip="Scară / balustradă interioară">Cere ofertă</a>
+            </div>
           </div>
         </article>
 
-        <article class="svc">
-          <div class="svc-img">
+        <article class="bento-card bento-7 reveal" style="--d:80ms">
+          <div class="bento-media">
             <img src="images/web/structura-ferme-hala.webp" width="1000" height="562" alt="Structură metalică cu ferme de acoperiș pentru spațiu comercial și industrial Timișoara" loading="lazy" />
           </div>
-          <div class="svc-body">
-            <h3>Structuri metalice</h3>
-            <p>Structuri interioare și exterioare pentru locuințe, terase, copertine, spații comerciale, hoteluri și hale — executate solid, pe dimensiunile proiectului.</p>
-            <div class="svc-meta"><a class="more" href="structuri-metalice-exterioare.html">Vezi Structuri →</a><a class="ask" href="#oferta" data-tip="Structură metalică">Cere ofertă</a></div>
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">04</span><span class="bento-pill">121 lucrări</span></div>
+          <div class="bento-body">
+            <h3>Structuri metalice &amp; terase</h3>
+            <p>Ferme de acoperiș, terase HoReCa, copertine auto, mezanine, poduri pietonale și hale mici sau medii — execuție după proiect sau măsurători directe.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="structuri-metalice-exterioare.html">Vezi Structuri →</a>
+              <a class="ask-link" href="#oferta" data-tip="Structură metalică">Cere ofertă</a>
+            </div>
           </div>
         </article>
 
-        <article class="svc">
-          <div class="svc-img">
-            <img src="images/web/mobilier-bar-metalic-laser.webp" width="1000" height="750" alt="Bar și mobilier metalic personalizat cu decupaj laser pentru terasă" loading="lazy" />
+        <article class="bento-card bento-6 reveal">
+          <div class="bento-media">
+            <img src="images/web/balustrada-int-metal-lemn.webp" width="1000" height="562" alt="Balustradă interioară modernă din metal negru mat cu mână curentă din lemn" loading="lazy" />
           </div>
-          <div class="svc-body">
-            <h3>Mobilier &amp; proiecte unicat</h3>
-            <p>Piese de mobilier metalic, baruri, panouri decorative și proiecte speciale după schița sau ideea ta — executate direct în hala noastră din Calea Șagului.</p>
-            <div class="svc-meta"><a class="more" href="despre.html">Vezi hala noastră →</a><a class="ask" href="#oferta" data-tip="Mobilier / proiect unicat">Cere ofertă</a></div>
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">05</span><span class="bento-pill">109 lucrări</span></div>
+          <div class="bento-body">
+            <h3>Balustrade interioare</h3>
+            <p>Profile negre mate cu mână curentă din lemn natural, fier forjat elegant sau inox — suduri șlefuite invizibil și montaj curat în case finisate.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="balustrade-interioare.html">Vezi Interioare →</a>
+              <a class="ask-link" href="#oferta" data-tip="Scară / balustradă interioară">Cere ofertă</a>
+            </div>
           </div>
         </article>
 
-        <article class="svc">
-          <div class="svc-img">
-            <img src="images/web/sudura-precizie-balustrada.webp" width="1000" height="1778" style="object-position:center 40%" alt="Sudor în echipament de protecție executând sudură de precizie la o balustradă metalică" loading="lazy" />
+        <article class="bento-card bento-6 reveal" style="--d:80ms">
+          <div class="bento-media">
+            <img src="images/web/sudura-precizie-balustrada.webp" width="1000" height="1778" style="object-position:center 38%" alt="Sudor în echipament de protecție executând sudură de precizie la o balustradă metalică" loading="lazy" />
           </div>
-          <div class="svc-body">
-            <h3>Reparații &amp; sudură de precizie</h3>
-            <p>Reparații la porți, garduri și structuri existente, modificări pe șantier și sudură de precizie pentru piese și ansambluri metalice.</p>
-            <div class="svc-meta"><a class="more" href="reparatii.html">Vezi Sudură →</a><a class="ask" href="#oferta" data-tip="Reparație / sudură">Cere ofertă</a></div>
+          <div class="bento-scrim" aria-hidden="true"></div>
+          <div class="bento-top"><span class="bento-num">06</span><span class="bento-pill">34 lucrări</span></div>
+          <div class="bento-body">
+            <h3>Sudură de precizie &amp; reparații</h3>
+            <p>Reparații porți lăsate, balamale, garduri, consolidări și piese metalice unicat — intervenții în hala Calea Șagului sau direct pe teren.</p>
+            <div class="bento-links">
+              <a class="primary-link" href="reparatii.html">Vezi Sudură →</a>
+              <a class="ask-link" href="#oferta" data-tip="Reparație / sudură">Cere ofertă</a>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- PORTOFOLIU -->
-  <section class="section" id="portofoliu">
+  <!-- 3. INTERACTIVE MATERIALS & RAL FINISHES SHOWROOM -->
+  <section class="section section-alt" id="finisaje">
     <div class="wrap">
-      <div class="section-head">
-        <div class="label">Portofoliu</div>
-        <h2>Lucrări executate de noi</h2>
-        <p>Fotografii reale din lucrări livrate clienților noștri — porți, garduri, balustrade, scări și structuri metalice executate la comandă.</p>
-        <p class="pf-hint">Filtrează după categorie sau apasă pe orice fotografie ca s-o vezi mărită.</p>
+      <div class="section-head reveal">
+        <div class="label">Măiestria materialelor</div>
+        <h2>Explorează finisajele și texturile din atelier</h2>
+        <p>Selectează un finisaj pentru a vedea cum arată pe lucrări reale executate de noi și pentru ce tip de proiect îl recomandăm.</p>
       </div>
 
-      <div class="pf-filters" role="tablist" aria-label="Filtrează portofoliul pe categorii">
-        <button type="button" class="pf-filter active" data-filter="all" role="tab" aria-selected="true">Toate (12)</button>
+      <div class="ral-shell reveal">
+        <div class="ral-swatches" role="tablist" aria-label="Selectează finisajul metalic">
+          <button type="button" class="ral-btn active" role="tab" aria-selected="true"
+            data-ral="Gri Antracit Mat (RAL 7016)"
+            data-img="images/web/hero-poarta-gard.webp"
+            data-alt="Gard și poartă modernă cu lamele gri antracit RAL 7016"
+            data-badge="RAL 7016 · Cel mai ales"
+            data-desc="Nuanța preferată pentru arhitectura contemporană din Timișoara. Maschează excelent praful, pune în valoare lamelele orizontale și decupajele CNC și rezistă impecabil la soare."
+            data-s1="Porți, garduri, balcoane"
+            data-s2="Grund + vopsea exterior UV"
+            data-s3="Modern & minimalist">
+            <span class="swatch-dot" style="background:linear-gradient(135deg,#434952,#262a30)"></span>
+            <span><strong>Gri Antracit Mat · RAL 7016</strong><small>Lamele moderne, decupaj CNC, fațade noi</small></span>
+          </button>
+
+          <button type="button" class="ral-btn" role="tab" aria-selected="false"
+            data-ral="Negru Mat Profund (RAL 9005)"
+            data-img="images/web/balustrada-int-metal-lemn.webp"
+            data-alt="Balustradă interioară negru mat RAL 9005 cu mână curentă din lemn"
+            data-badge="RAL 9005 · Contrast arhitectural"
+            data-desc="Linii grafice precise și eleganță atemporală. Este alegerea ideală pentru balustrade interioare cu lemn natural, scări pe vang și fațade luminoase."
+            data-s1="Scări & balustrade interioare"
+            data-s2="Finisaj fin mat satinat"
+            data-s3="Industrial & contemporan">
+            <span class="swatch-dot" style="background:linear-gradient(135deg,#2a2b2f,#0e0f12)"></span>
+            <span><strong>Negru Mat Profund · RAL 9005</strong><small>Scări interioare, profile fine, design curat</small></span>
+          </button>
+
+          <button type="button" class="ral-btn" role="tab" aria-selected="false"
+            data-ral="Fier Forjat Clasic & Patină"
+            data-img="images/web/poarta-batanta-fier-forjat.webp"
+            data-alt="Poartă batantă din fier forjat negru cu ornamente clasice"
+            data-badge="Fier Forjat · Lucrat atent"
+            data-desc="Bare pline, elemente curbe și detalii ornamentale sudate curat și finisate manual. Oferă prestanță caselor clasice, vilelor și hotelurilor."
+            data-s1="Porți batante, balcoane clasice"
+            data-s2="Tratament multistrat anticoroziune"
+            data-s3="Clasic, boieresc, organic">
+            <span class="swatch-dot" style="background:linear-gradient(135deg,#66553a,#1b1917)"></span>
+            <span><strong>Fier Forjat Clasic &amp; Patină</strong><small>Ornamente forjate, bare pline, eleganță clasică</small></span>
+          </button>
+
+          <button type="button" class="ral-btn" role="tab" aria-selected="false"
+            data-ral="Oțel + Lemn Masiv"
+            data-img="images/web/scara-int-vang-lateral.webp"
+            data-alt="Scară metalică interioară pe vang lateral negru cu trepte din lemn masiv"
+            data-badge="Mix Structural · Oțel & Lemn"
+            data-desc="Îmbină rigiditatea fără vibrații a unui vang metalic calculat corect cu căldura treptelor și a mâinii curente din stejar sau fag."
+            data-s1="Scări interioare & balustrade"
+            data-s2="Suduri șlefuite invizibil"
+            data-s3="Cald & arhitectural">
+            <span class="swatch-dot" style="background:linear-gradient(135deg,#b5824a 50%,#1b1d22 50%)"></span>
+            <span><strong>Oțel Structural + Lemn Masiv</strong><small>Scări pe vang, balustrade cu mână curentă lemn</small></span>
+          </button>
+
+          <button type="button" class="ral-btn" role="tab" aria-selected="false"
+            data-ral="Oțel & Inox Satinat"
+            data-img="images/web/scara-int-lemn-inox.webp"
+            data-alt="Scară interioară modernă cu balustradă din inox satinat și trepte din lemn"
+            data-badge="Inox · Zero rugină"
+            data-desc="Finisaj curat, ușor de întreținut și extrem de rezistent pentru interior, terase moderne, clinici, birouri și spații comerciale."
+            data-s1="Balustrade, hoteluri, birouri"
+            data-s2="Rezistență naturală la coroziune"
+            data-s3="Modern & comercial">
+            <span class="swatch-dot" style="background:linear-gradient(135deg,#e2e5ea,#8a919c)"></span>
+            <span><strong>Oțel &amp; Inox Satinat</strong><small>Interioare luminoase, spații HoReCa &amp; birouri</small></span>
+          </button>
+        </div>
+
+        <div class="ral-stage">
+          <div class="ral-visual">
+            <img id="ralImg" src="images/web/hero-poarta-gard.webp" width="1400" height="788" alt="Gard și poartă modernă cu lamele gri antracit RAL 7016" loading="lazy" />
+            <span class="ral-badge" id="ralBadge">RAL 7016 · Cel mai ales</span>
+          </div>
+          <div class="ral-info">
+            <h3 id="ralTitle">Gri Antracit Mat (RAL 7016)</h3>
+            <p id="ralDesc">Nuanța preferată pentru arhitectura contemporană din Timișoara. Maschează excelent praful, pune în valoare lamelele orizontale și decupajele CNC și rezistă impecabil la soare.</p>
+            <div class="ral-specs">
+              <div class="ral-spec"><span>Recomandat pentru</span><strong id="ralS1">Porți, garduri, balcoane</strong></div>
+              <div class="ral-spec"><span>Protecție</span><strong id="ralS2">Grund + vopsea exterior UV</strong></div>
+              <div class="ral-spec"><span>Stil arhitectural</span><strong id="ralS3">Modern &amp; minimalist</strong></div>
+            </div>
+            <a class="btn btn-gold btn-sm" href="#oferta" id="ralPickCta">Alege acest finisaj în ofertă →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EDITORIAL LOOKBOOK PORTFOLIO -->
+  <section class="section" id="portofoliu">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="label">Lookbook · Lucrări reale</div>
+        <h2>Fotografii din proiecte livrate de noi</h2>
+        <p>Fără poze de pe internet sau randări. Filtrează după categorie sau apasă pe orice lucrare pentru vizualizare pe tot ecranul.</p>
+      </div>
+
+      <div class="pf-filters reveal" role="tablist" aria-label="Filtrează portofoliul pe categorii">
+        <button type="button" class="pf-filter active" data-filter="all" role="tab" aria-selected="true">Selecție (12)</button>
         <button type="button" class="pf-filter" data-filter="porti" role="tab" aria-selected="false">Porți &amp; Garduri (4)</button>
         <button type="button" class="pf-filter" data-filter="balustrade" role="tab" aria-selected="false">Balustrade &amp; Scări (4)</button>
         <button type="button" class="pf-filter" data-filter="structuri" role="tab" aria-selected="false">Structuri &amp; Proiecte (4)</button>
       </div>
 
-      <div class="pf-grid" id="pfGrid">
+      <div class="pf-grid reveal" id="pfGrid">
         <figure class="pf" data-cat="porti" data-tip="Poartă metalică / gard" tabindex="0" role="button" aria-label="Mărește fotografia: Poartă modernă cu decupaj CNC">
           <img src="images/web/poarta-cnc-moderna.webp" width="1000" height="562" alt="Poartă metalică modernă gri antracit cu model geometric decupat CNC în Timișoara" loading="lazy" />
           <span class="zoom" aria-hidden="true">⤢</span>
@@ -670,10 +960,10 @@
         </figure>
       </div>
 
-      <div class="pf-more-bar" aria-label="Galerii complete pe categorii">
-        <p>Vrei să vezi mai multe lucrări? Avem peste 560 de fotografii reale organizate pe categorii:</p>
+      <div class="pf-more-bar reveal" aria-label="Galerii complete pe categorii">
+        <p>Explorează arhiva completă — 565 de fotografii reale organizate pe categorii:</p>
         <div class="pf-more-links">
-          <a href="porti.html#lucrari">Porți &amp; Garduri (93 poze) →</a>
+          <a href="porti.html#lucrari">Porți &amp; Garduri (93) →</a>
           <a href="balustrade-exterioare.html#lucrari">Balustrade exterioare (67) →</a>
           <a href="balustrade-interioare.html#lucrari">Balustrade interioare (109) →</a>
           <a href="scari.html#lucrari">Scări metalice (41) →</a>
@@ -685,52 +975,54 @@
     </div>
   </section>
 
-  <!-- DESPRE NOI / HALA PROPRIE -->
-  <section class="section about-section" id="despre">
-    <div class="wrap about-grid">
-      <figure class="about-photo">
-        <img src="images/web/hala-vang-scara-sudat.webp" width="1000" height="562" alt="Vang de scară metalică sudat cu precizie în hala de producție Niponn General Company Calea Șagului" loading="lazy" />
-        <figcaption>Din hala noastră (Calea Șagului) — vang metalic pregătit pentru montaj</figcaption>
-      </figure>
-      <div>
-        <div class="label">Despre noi &amp; Hală</div>
-        <h2>Atelier propriu pe Calea Șagului, materiale serioase și lucrări care rezistă</h2>
-        <p style="color:var(--ink2);margin-top:12px">Cu peste 10 ani de experiență în confecții metalice în Timișoara, la Niponn General Company executăm direct în hala noastră din zona Calea Șagului (vis-a-vis de Shopping City) fiecare poartă, balustradă, scară sau structură metalică — fără intermediari și fără soluții „de serie” care nu se potrivesc la fața locului.</p>
+  <!-- 5. DESPRE NOI & HALA PROPRIE -->
+  <section class="section section-alt" id="despre">
+    <div class="wrap craft-grid">
+      <div class="craft-photos reveal">
+        <figure class="craft-photo-main">
+          <img src="images/web/hala-vang-scara-sudat.webp" width="1000" height="562" alt="Vang de scară metalică sudat cu precizie în hala de producție Niponn General Company Calea Șagului" loading="lazy" />
+          <figcaption>Hala proprie · Calea Șagului — vang de scară sudat la cotă</figcaption>
+        </figure>
+      </div>
+      <div class="reveal" style="--d:90ms">
+        <div class="label">Atelierul propriu · Calea Șagului</div>
+        <h2>Execuție directă în hală, fără intermediari și fără compromis</h2>
+        <p style="color:var(--ink2);margin-top:14px">Cu peste 10 ani de experiență în confecții metalice în Timișoara, la Niponn General Company executăm direct în hala noastră din zona Calea Șagului (vis-a-vis de Shopping City) fiecare poartă, balustradă, scară sau structură metalică — cu materiale calibrate și suduri curate care rămân impecabile ani la rând.</p>
         <ul class="about-list">
-          <li><span><strong>Măsurători exacte pe teren:</strong> venim, verificăm cotele și găsim soluția tehnică potrivită spațiului tău.</span></li>
-          <li><span><strong>Sudură curată &amp; materiale solide:</strong> folosim profile cu grosime corectă, astfel încât lucrarea să rămână rigidă și dreaptă ani la rând.</span></li>
-          <li><span><strong>Protecție pentru exterior:</strong> pregătire atentă a suprafeței, grund anticoroziv și vopsire rezistentă la ploaie, îngheț și soare.</span></li>
-          <li><span><strong>Preț clar de la început:</strong> știi exact costul și termenul de execuție înainte să intrăm în producție.</span></li>
+          <li><span><strong>Măsurători exacte pe teren:</strong> venim în Timișoara și Timiș, verificăm cotele și alegem soluția tehnică potrivită spațiului tău.</span></li>
+          <li><span><strong>Profile serioase &amp; sudură fină:</strong> nu facem economie la grosimea oțelului — lucrarea rămâne rigidă, dreaptă și sigură.</span></li>
+          <li><span><strong>Protecție reală contra ruginii:</strong> curățare mecanică, degresare, grund anticoroziv și vopsire de exterior rezistentă la UV și îngheț.</span></li>
+          <li><span><strong>Preț clar înainte de producție:</strong> știi exact costul total și termenul de livrare înainte să intrăm în execuție.</span></li>
         </ul>
-        <p style="margin-top:18px"><a class="btn btn-ghost btn-sm" href="despre.html">Află mai multe despre hala noastră →</a></p>
+        <p style="margin-top:22px"><a class="btn btn-ghost btn-sm" href="despre.html">Vezi cele 100 de poze din hală →</a></p>
       </div>
     </div>
   </section>
 
-  <!-- CUM LUCRĂM -->
+  <!-- 6. PROCESUL ÎN 4 PAȘI -->
   <section class="section" id="cum-lucram">
     <div class="wrap">
-      <div class="section-head">
-        <div class="label">Cum lucrăm</div>
-        <h2>De la telefon la montaj, în 4 pași</h2>
+      <div class="section-head reveal">
+        <div class="label">Proces transparent</div>
+        <h2>De la schiță la montaj, în 4 pași</h2>
       </div>
-      <div class="steps">
-        <div class="step"><div class="num">01</div><h3>Ceri oferta</h3><p>Completezi formularul de mai jos sau suni la 0743 516 823. Ne spui ce vrei, unde e lucrarea și eventual ne trimiți o poză.</p></div>
-        <div class="step"><div class="num">02</div><h3>Măsurăm și ofertăm</h3><p>Stabilim măsurătorile exacte și primești prețul complet al lucrării înainte să începem execuția.</p></div>
-        <div class="step"><div class="num">03</div><h3>Executăm în hală</h3><p>Lucrarea se fabrică în hala noastră, cu materiale de calitate, sudură de precizie și finisaj curat.</p></div>
-        <div class="step"><div class="num">04</div><h3>Livrăm și montăm</h3><p>Lucrarea finită ajunge la tine și este montată corect, în Timișoara și în localitățile învecinate.</p></div>
+      <div class="steps reveal">
+        <div class="step"><div class="num">01</div><h3>Ne scrii sau suni</h3><p>Folosești configuratorul de mai jos sau suni la 0743 516 823. Ne trimiți dimensiunile orientative și o poză.</p></div>
+        <div class="step"><div class="num">02</div><h3>Măsurăm &amp; ofertăm</h3><p>Venim pe teren, verificăm cotele exacte și primești oferta completă înainte să începem lucrul.</p></div>
+        <div class="step"><div class="num">03</div><h3>Executăm în hală</h3><p>Debităm, sudăm, șlefuim și protejăm anticoroziv lucrarea în hala noastră din zona Calea Șagului.</p></div>
+        <div class="step"><div class="num">04</div><h3>Livrăm &amp; montăm</h3><p>Montăm curat și precis în Timișoara, Dumbrăvița, Giroc, Moșnița Nouă, Ghiroda și întreg județul Timiș.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- TESTIMONIALE -->
-  <section class="section" id="testimoniale" style="padding-top:10px">
+  <!-- 7. TESTIMONIALE & GHIDURI -->
+  <section class="section section-alt" id="testimoniale">
     <div class="wrap">
-      <div class="section-head">
-        <div class="label">Testimoniale</div>
-        <h2>Ce spun clienții</h2>
+      <div class="section-head reveal">
+        <div class="label">Recomandări reale</div>
+        <h2>Ce spun clienții din Timișoara</h2>
       </div>
-      <div class="testi-grid">
+      <div class="testi-grid reveal">
         <article class="testi">
           <div class="testi-top"><div class="stars" aria-label="5 din 5 stele">★★★★★</div><span class="tag">Poartă metalică</span></div>
           <blockquote>„Am apelat la Niponn General Company pentru o poartă metalică personalizată și am fost impresionat de profesionalismul și calitatea execuției. Recomand cu încredere!”</blockquote>
@@ -750,45 +1042,44 @@
     </div>
   </section>
 
-  <!-- GHIDURI UTILE -->
-  <section class="section" id="ghiduri" style="padding-top:10px">
+  <section class="section" id="ghiduri">
     <div class="wrap">
-      <div class="section-head">
-        <div class="label">Ghiduri utile</div>
-        <h2>Informații practice înainte să comanzi confecții metalice</h2>
-        <p>Răspunsuri concrete din experiența noastră din hală despre costuri, materiale și protecția împotriva ruginii.</p>
+      <div class="section-head reveal">
+        <div class="label">Ghiduri din atelier</div>
+        <h2>Informații practice înainte să comanzi</h2>
+        <p>Răspunsuri directe din experiența noastră despre buget, materiale și rezistența în timp.</p>
       </div>
-      <div class="guides-grid">
+      <div class="guides-grid reveal">
         <a class="guide-card" href="ghid-preturi-porti-metalice.html">
           <span class="gtag">Ghid de buget</span>
           <h3>Cât costă o poartă metalică și un gard la comandă</h3>
-          <p>Cum se formează prețul între poarta culisantă și cea batantă, ce diferență fac lamelele, CNC-ul sau fierul forjat și cum pregătești stâlpii.</p>
+          <p>Diferențe între culisantă și batantă, lamele vs. CNC vs. fier forjat și pregătirea pentru automatizare.</p>
           <span class="gread">Citește ghidul →</span>
         </a>
         <a class="guide-card" href="ghid-protectie-anticoroziva-metal.html">
           <span class="gtag">Ghid tehnic</span>
           <h3>Cum se protejează confecțiile metalice de rugină</h3>
-          <p>Pașii corecți de la curățarea sudurilor și grundul anticoroziv până la vopsirea de exterior și întreținerea pe termen lung.</p>
+          <p>Pașii corecți de la curățarea sudurilor și degresare până la grundul anticoroziv și vopsirea de exterior.</p>
           <span class="gread">Citește ghidul →</span>
         </a>
         <a class="guide-card" href="balustrade-interioare.html">
-          <span class="gtag">Serviciu dedicat</span>
+          <span class="gtag">Galerie dedicată · 109 poze</span>
           <h3>Balustrade interioare din metal, lemn și inox</h3>
-          <p>Modele moderne cu profil negru mat, mână curentă din lemn sau fier forjat — lucrate pe cotele exacte ale scării tale.</p>
-          <span class="gread">Vezi modele &amp; detalii →</span>
+          <p>Modele contemporane negre mate, lemn masiv sau fier forjat — lucrate milimetric pe scara casei tale.</p>
+          <span class="gread">Vezi modelele →</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ÎNTREBĂRI FRECVENTE -->
-  <section class="section" id="intrebari" style="padding-top:10px">
+  <!-- 8. ÎNTREBĂRI FRECVENTE -->
+  <section class="section section-alt" id="intrebari">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div class="label">Întrebări frecvente</div>
-        <h2>Ce întreabă cel mai des clienții înainte să comande</h2>
+        <h2>Claritate din primul minut</h2>
       </div>
-      <div class="faq-list">
+      <div class="faq-list reveal">
         <details class="faq-item" open>
           <summary>Cum se calculează prețul unei lucrări?</summary>
           <p>Fiecare lucrare se calculează individual, în funcție de dimensiuni, model (simplu, lamele, CNC sau fier forjat), grosimea profilului, finisaj și condițiile de montaj. Primești o ofertă clară și gratuită înainte să decidem începerea execuției.</p>
@@ -799,23 +1090,23 @@
         </details>
         <details class="faq-item">
           <summary>Cum sunt protejate porțile și balustradele de exterior contra ruginii?</summary>
-          <p>Curățăm și pregătim corect sudurile și suprafețele metalice, aplicăm protecție anticorozivă și vopsire potrivită pentru exterior. Putem discuta și opțiuni speciale de finisaj în funcție de proiect.</p>
+          <p>Curățăm și pregătim corect sudurile și suprafețele metalice, degresăm, aplicăm grund anticoroziv și vopsire rezistentă la intemperii. Putem discuta și opțiuni speciale de finisaj în funcție de proiect.</p>
         </details>
         <details class="faq-item">
           <summary>Pot să vă trimit o poză cu locul montajului sau cu un model care îmi place?</summary>
-          <p>Da, chiar ne ajută mult! După ce completezi formularul sau direct pe WhatsApp la <a href="tel:+40743516823" style="font-weight:700">0743 516 823</a>, ne poți trimite poze cu spațiul tău sau o schiță cu dimensiunile aproximative.</p>
+          <p>Da, chiar ne ajută mult! Direct pe WhatsApp la <a href="tel:+40743516823" style="font-weight:700;color:var(--gold)">0743 516 823</a> sau din configuratorul de mai jos poți atașa imediat poze cu spațiul tău.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- FORMULAR OFERTĂ -->
-  <section class="section form-section" id="oferta">
+  <!-- 9. VISUAL OFFER CONFIGURATOR -->
+  <section class="section" id="oferta">
     <div class="wrap form-grid">
-      <div>
-        <div class="label">Formular de ofertă</div>
-        <h2>Spune-ne ce lucrare vrei. Răspundem cu preț.</h2>
-        <p style="color:var(--ink2);margin-top:12px">Completezi câmpurile din dreapta și mesajul ajunge direct la noi, gata scris — pe WhatsApp sau pe email, cum preferi. Cu cât treci dimensiuni mai apropiate de realitate, cu atât oferta e mai exactă din prima.</p>
+      <div class="reveal">
+        <div class="label">Configurator de ofertă</div>
+        <h2>Configurează lucrarea. Răspundem rapid cu preț.</h2>
+        <p style="color:var(--ink2);margin-top:12px">Alege tipul lucrării și finisajul dorit, completează câteva detalii și mesajul se deschide gata structurat pe WhatsApp sau email.</p>
         <div class="contact-lines">
           <div class="contact-line">
             <div><span class="k">Telefon / WhatsApp</span><a href="tel:+40743516823">0743 516 823</a></div>
@@ -826,41 +1117,48 @@
             <a class="btn btn-ghost btn-sm" href="mailto:west_flo70@yahoo.com">Scrie</a>
           </div>
           <div class="contact-line">
-            <div><span class="k">Program</span><span style="font-weight:700">Luni – Vineri · 09:00 – 17:00</span></div>
-          </div>
-          <div class="contact-line">
             <div><span class="k">Hala de producție</span><span style="font-weight:700">Timișoara, Calea Șagului (vis-a-vis de Shopping City)</span></div>
           </div>
           <div class="contact-line">
-            <div><span class="k">Zonă de acoperire</span><span style="font-weight:700">Timișoara și județul Timiș</span></div>
+            <div><span class="k">Program</span><span style="font-weight:700">Luni – Vineri · 09:00 – 17:00</span></div>
           </div>
         </div>
       </div>
 
-      <form class="oferta" id="ofertaForm" novalidate>
+      <form class="oferta reveal" style="--d:80ms" id="ofertaForm" novalidate>
         <div class="form-error" id="formError" role="alert"></div>
+
+        <p class="cfg-step">01 · Alege tipul lucrării</p>
+        <div class="chip-grid" id="tipChips" role="group" aria-label="Tip lucrare">
+          <button type="button" class="chip-btn active" data-val="Poartă metalică / gard">Poartă &amp; Gard</button>
+          <button type="button" class="chip-btn" data-val="Balustradă exterioară">Balustradă ext.</button>
+          <button type="button" class="chip-btn" data-val="Scară / balustradă interioară">Scară / Balustradă int.</button>
+          <button type="button" class="chip-btn" data-val="Structură metalică">Structură metalică</button>
+          <button type="button" class="chip-btn" data-val="Mobilier / proiect unicat">Mobilier / Unicat</button>
+          <button type="button" class="chip-btn" data-val="Reparație / sudură">Reparație / Sudură</button>
+        </div>
+        <input type="hidden" id="f-tip" name="tip" value="Poartă metalică / gard" />
+
+        <p class="cfg-step">02 · Finisaj preferat</p>
+        <div class="chip-grid" id="ralChips" role="group" aria-label="Finisaj preferat">
+          <button type="button" class="chip-btn active" data-val="Gri Antracit Mat (RAL 7016)"><span class="chip-dot" style="background:#383d45"></span>RAL 7016 Antracit</button>
+          <button type="button" class="chip-btn" data-val="Negru Mat Profund (RAL 9005)"><span class="chip-dot" style="background:#141518"></span>RAL 9005 Negru</button>
+          <button type="button" class="chip-btn" data-val="Fier Forjat Clasic & Patină"><span class="chip-dot" style="background:#66553a"></span>Fier Forjat</button>
+          <button type="button" class="chip-btn" data-val="Oțel + Lemn Masiv"><span class="chip-dot" style="background:#b5824a"></span>Metal + Lemn</button>
+          <button type="button" class="chip-btn" data-val="Oțel & Inox Satinat"><span class="chip-dot" style="background:#c5cad3"></span>Inox / Altul</button>
+        </div>
+        <input type="hidden" id="f-ral" name="ral" value="Gri Antracit Mat (RAL 7016)" />
+
+        <p class="cfg-step">03 · Datele tale &amp; dimensiuni</p>
         <div class="frow two">
           <div class="field"><label for="f-nume">Numele tău *</label><input id="f-nume" name="nume" type="text" autocomplete="name" placeholder="Ex. Ion Popescu" required /></div>
           <div class="field"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" placeholder="Ex. 07xx xxx xxx" required /></div>
         </div>
-        <div class="field"><label for="f-email">Email <span class="opt">(opțional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="Ex. nume@email.com" /></div>
         <div class="frow two">
-          <div class="field"><label for="f-tip">Tip lucrare *</label>
-            <select id="f-tip" name="tip" required>
-              <option value="">Alege tipul lucrării…</option>
-              <option>Poartă metalică / gard</option>
-              <option>Balustradă exterioară</option>
-              <option>Scară / balustradă interioară</option>
-              <option>Structură metalică</option>
-              <option>Mobilier / proiect unicat</option>
-              <option>Reparație / sudură</option>
-              <option>Altceva</option>
-            </select>
-          </div>
           <div class="field"><label for="f-loc">Localitate *</label><input id="f-loc" name="localitate" type="text" placeholder="Ex. Timișoara, Giroc…" required /></div>
+          <div class="field"><label for="f-dim">Dimensiuni aprox. <span class="opt">(opțional)</span></label><input id="f-dim" name="dimensiuni" type="text" placeholder="Ex. 4 m × 1,8 m" /></div>
         </div>
-        <div class="field"><label for="f-dim">Dimensiuni aproximative <span class="opt">(opțional)</span></label><input id="f-dim" name="dimensiuni" type="text" placeholder="Ex. 4 m lățime × 1,8 m înălțime" /></div>
-        <div class="field"><label for="f-msg">Descrie lucrarea *</label><textarea id="f-msg" name="mesaj" placeholder="Ex. Vreau o poartă culisantă gri antracit, model cu lamele. Am deja stâlpii turnați." required></textarea></div>
+        <div class="field"><label for="f-msg">Descrie lucrarea *</label><textarea id="f-msg" name="mesaj" placeholder="Ex. Poartă culisantă cu lamele moderne, pregătită pentru automatizare. Stâlpii sunt deja turnați." required></textarea></div>
         <div class="field"><label>Cum preferi să te contactăm?</label>
           <div class="pills">
             <label><input type="radio" name="contact" value="WhatsApp" checked /> WhatsApp</label>
@@ -882,14 +1180,14 @@
     </div>
   </section>
 
-  <!-- APEL FINAL -->
-  <section class="section">
+  <!-- CTA BANNER -->
+  <section class="section" style="padding-top:12px">
     <div class="wrap">
-      <div class="cta-banner">
-        <h2>Ai o lucrare în minte?</h2>
-        <p>Sună-ne la <a href="tel:+40743516823" style="font-weight:700;color:#f5f1e6">0743 516 823</a> sau trimite-ne câteva detalii pe WhatsApp și îți oferim o estimare fără obligații.</p>
+      <div class="cta-banner reveal">
+        <h2>Ai un proiect metalic în minte?</h2>
+        <p>Sună-ne direct la <a href="tel:+40743516823" style="font-weight:700;color:#ebd077">0743 516 823</a> sau trimite o poză pe WhatsApp. Lucrăm în hala proprie din Timișoara, zona Calea Șagului (vis-a-vis de Shopping City).</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="#oferta">Cere o ofertă gratuită</a>
+          <a class="btn btn-gold" href="#oferta">Configurează oferta</a>
           <a class="btn btn-wa" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener">Scrie-ne pe WhatsApp</a>
         </div>
       </div>
@@ -898,7 +1196,7 @@
 
 </main>
 
-<!-- LIGHTBOX PORTOFOLIU -->
+<!-- LIGHTBOX -->
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotografie mărită din portofoliu" aria-hidden="true">
   <div class="lb-top">
     <span class="lb-count" id="lbCount"></span>
@@ -944,50 +1242,141 @@
   var PHONE_WA = '40743516823';
   var EMAIL = 'west_flo70@yahoo.com';
 
-  // Mobile menu toggle
+  // 1. Dual Theme Switcher (Dark Showroom <-> Architectural Light)
+  var themeBtn = document.getElementById('themeToggle');
+  var themeLabel = document.getElementById('themeLabel');
+  function syncThemeUI(){
+    var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+    if (themeLabel) themeLabel.textContent = cur === 'dark' ? 'Luminos' : 'Showroom';
+  }
+  syncThemeUI();
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function(){
+      var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('niponn_theme', next); } catch(e){}
+      syncThemeUI();
+    });
+  }
+
+  // 2. Smart Topbar over Hero
+  var topbar = document.getElementById('siteTopbar');
+  function onScroll(){
+    if (!topbar) return;
+    topbar.classList.toggle('scrolled', window.scrollY > 40);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // 3. Scroll-Reveal Motion
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(ent){
+        if (ent.isIntersecting) {
+          ent.target.classList.add('in-view');
+          io.unobserve(ent.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -30px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in-view'); });
+  }
+
+  // 4. Mobile menu
   var menuToggle = document.getElementById('menuToggle');
   var mobileNav = document.getElementById('mobileNav');
   function closeMenu(){
     mobileNav.classList.remove('open');
     menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Deschide meniul');
   }
   menuToggle.addEventListener('click', function(){
     var open = mobileNav.classList.toggle('open');
     menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    menuToggle.setAttribute('aria-label', open ? 'Închide meniul' : 'Deschide meniul');
   });
-  mobileNav.querySelectorAll('a').forEach(function(link){
-    link.addEventListener('click', closeMenu);
+  mobileNav.querySelectorAll('a').forEach(function(link){ link.addEventListener('click', closeMenu); });
+
+  // 5. Interactive RAL Finishes Showroom
+  var ralBtns = Array.prototype.slice.call(document.querySelectorAll('.ral-btn'));
+  var ralImg = document.getElementById('ralImg');
+  var ralBadge = document.getElementById('ralBadge');
+  var ralTitle = document.getElementById('ralTitle');
+  var ralDesc = document.getElementById('ralDesc');
+  var ralS1 = document.getElementById('ralS1');
+  var ralS2 = document.getElementById('ralS2');
+  var ralS3 = document.getElementById('ralS3');
+  var activeRalValue = 'Gri Antracit Mat (RAL 7016)';
+
+  ralBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      ralBtns.forEach(function(b){
+        var isA = b === btn;
+        b.classList.toggle('active', isA);
+        b.setAttribute('aria-selected', isA ? 'true' : 'false');
+      });
+      activeRalValue = btn.getAttribute('data-ral');
+      ralImg.style.opacity = '0.35';
+      setTimeout(function(){
+        ralImg.src = btn.getAttribute('data-img');
+        ralImg.alt = btn.getAttribute('data-alt');
+        ralImg.style.opacity = '1';
+      }, 130);
+      ralBadge.textContent = btn.getAttribute('data-badge');
+      ralTitle.textContent = activeRalValue;
+      ralDesc.textContent = btn.getAttribute('data-desc');
+      ralS1.textContent = btn.getAttribute('data-s1');
+      ralS2.textContent = btn.getAttribute('data-s2');
+      ralS3.textContent = btn.getAttribute('data-s3');
+    });
   });
 
-  // Form helpers
-  function val(id){ return (document.getElementById(id).value || '').trim(); }
-  function setWorkType(tip){
-    if (!tip) return;
-    var sel = document.getElementById('f-tip');
-    for (var j=0;j<sel.options.length;j++){
-      if (sel.options[j].text === tip || sel.options[j].value === tip){ sel.selectedIndex = j; break; }
+  // 6. Visual Configurator Chips
+  function wireChips(containerId, hiddenId){
+    var box = document.getElementById(containerId);
+    var hidden = document.getElementById(hiddenId);
+    if (!box || !hidden) return function(){};
+    var btns = Array.prototype.slice.call(box.querySelectorAll('.chip-btn'));
+    function selectVal(v){
+      if (!v) return;
+      hidden.value = v;
+      btns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-val') === v); });
     }
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){ selectVal(b.getAttribute('data-val')); });
+    });
+    return selectVal;
   }
+  var setWorkType = wireChips('tipChips', 'f-tip');
+  var setRalChoice = wireChips('ralChips', 'f-ral');
 
+  document.getElementById('ralPickCta').addEventListener('click', function(){
+    setRalChoice(activeRalValue);
+  });
+  document.querySelectorAll('[data-tip]').forEach(function(link){
+    if (link.tagName === 'A') {
+      link.addEventListener('click', function(){ setWorkType(this.getAttribute('data-tip')); });
+    }
+  });
+
+  // 7. Form handling
+  function val(id){ var el = document.getElementById(id); return el ? (el.value || '').trim() : ''; }
   function collect(){
     var contact = 'WhatsApp';
     var radios = document.querySelectorAll('input[name="contact"]');
     for (var i=0;i<radios.length;i++){ if (radios[i].checked) contact = radios[i].value; }
     return {
-      nume: val('f-nume'), tel: val('f-tel'), email: val('f-email'),
-      tip: val('f-tip'), loc: val('f-loc'), dim: val('f-dim'),
+      nume: val('f-nume'), tel: val('f-tel'), tip: val('f-tip'),
+      ral: val('f-ral'), loc: val('f-loc'), dim: val('f-dim'),
       msg: val('f-msg'), contact: contact
     };
   }
-
   function validate(d){
     var err = document.getElementById('formError');
     var missing = [];
     if (!d.nume) missing.push('numele');
     if (!d.tel) missing.push('telefonul');
-    if (!d.tip) missing.push('tipul lucrării');
     if (!d.loc) missing.push('localitatea');
     if (!d.msg) missing.push('descrierea lucrării');
     if (d.tel && d.tel.replace(/[^0-9]/g,'').length < 9) missing.push('un număr de telefon valid');
@@ -1000,23 +1389,21 @@
     err.style.display = 'none';
     return true;
   }
-
   function buildMessage(d){
     var lines = [
       'Cerere ofertă — Niponn General Company',
       '',
       'Nume: ' + d.nume,
-      'Telefon: ' + d.tel
+      'Telefon: ' + d.tel,
+      'Tip lucrare: ' + d.tip,
+      'Finisaj dorit: ' + d.ral,
+      'Localitate: ' + d.loc
     ];
-    if (d.email) lines.push('Email: ' + d.email);
-    lines.push('Tip lucrare: ' + d.tip);
-    lines.push('Localitate: ' + d.loc);
     if (d.dim) lines.push('Dimensiuni aproximative: ' + d.dim);
     lines.push('Descriere: ' + d.msg);
     lines.push('Prefer să fiu contactat prin: ' + d.contact);
     return lines.join('\n');
   }
-
   var lastMessage = '';
   function showDone(d, channel){
     var box = document.getElementById('doneBox');
@@ -1026,36 +1413,29 @@
     box.style.display = 'block';
     box.scrollIntoView({behavior:'smooth', block:'nearest'});
   }
-
   document.getElementById('sendWa').addEventListener('click', function(){
     var d = collect();
     if (!validate(d)) return;
-    var url = 'https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(buildMessage(d));
-    window.open(url, '_blank', 'noopener');
+    window.open('https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(buildMessage(d)), '_blank', 'noopener');
     showDone(d, 'WhatsApp');
   });
-
   document.getElementById('sendMail').addEventListener('click', function(){
     var d = collect();
     if (!validate(d)) return;
     var subject = 'Cerere ofertă: ' + d.tip + ' — ' + d.nume;
-    var url = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage(d));
-    window.location.href = url;
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage(d));
     showDone(d, 'aplicația de email');
   });
-
   document.getElementById('copyMsg').addEventListener('click', function(){
     var btn = this;
-    if (!lastMessage) return;
-    if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(lastMessage).then(function(){
-        btn.textContent = 'Copiat ✓';
-        setTimeout(function(){ btn.textContent = 'Copiază textul'; }, 2200);
-      });
-    }
+    if (!lastMessage || !navigator.clipboard) return;
+    navigator.clipboard.writeText(lastMessage).then(function(){
+      btn.textContent = 'Copiat ✓';
+      setTimeout(function(){ btn.textContent = 'Copiază textul'; }, 2200);
+    });
   });
 
-  // Portfolio filtering + Lightbox
+  // 8. Portfolio Filtering + Lightbox
   var allPfItems = Array.prototype.slice.call(document.querySelectorAll('#pfGrid .pf'));
   var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.pf-filter'));
   var visiblePfItems = allPfItems.slice();
@@ -1082,66 +1462,49 @@
   var lbTitle = document.getElementById('lbTitle');
   var lbSub = document.getElementById('lbSub');
   var lbCount = document.getElementById('lbCount');
-  var lbIndex = 0;
-  var lbLastFocus = null;
-  var lbCurrentItem = null;
+  var lbIndex = 0, lbLastFocus = null, lbCurrentItem = null;
 
   function pfData(item){
     var img = item.querySelector('img');
     var cap = item.querySelector('figcaption');
-    var title = '', sub = '';
-    if (cap){
-      var small = cap.querySelector('small');
-      title = (cap.childNodes[0] ? cap.childNodes[0].textContent : '').trim();
-      sub = small ? small.textContent.trim() : '';
-    }
+    var small = cap ? cap.querySelector('small') : null;
     return {
       src: img.getAttribute('src'),
-      alt: img.getAttribute('alt') || title,
-      title: title,
-      sub: sub,
+      alt: img.getAttribute('alt') || '',
+      title: (cap && cap.childNodes[0] ? cap.childNodes[0].textContent : '').trim(),
+      sub: small ? small.textContent.trim() : '',
       tip: item.getAttribute('data-tip') || ''
     };
   }
-
   function lbShow(i){
     if (!visiblePfItems.length) return;
     lbIndex = (i + visiblePfItems.length) % visiblePfItems.length;
     lbCurrentItem = visiblePfItems[lbIndex];
     var d = pfData(lbCurrentItem);
-    lbImg.src = d.src;
-    lbImg.alt = d.alt;
-    lbTitle.textContent = d.title;
-    lbSub.textContent = d.sub;
+    lbImg.src = d.src; lbImg.alt = d.alt;
+    lbTitle.textContent = d.title; lbSub.textContent = d.sub;
     lbCount.textContent = (lbIndex + 1) + ' / ' + visiblePfItems.length;
   }
-
   function lbOpen(item){
     var idx = visiblePfItems.indexOf(item);
     if (idx < 0) return;
-    lbLastFocus = item;
-    lbShow(idx);
-    lb.classList.add('open');
-    lb.setAttribute('aria-hidden', 'false');
+    lbLastFocus = item; lbShow(idx);
+    lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
     document.body.classList.add('lb-lock');
     document.getElementById('lbClose').focus();
   }
-
   function lbCloseFn(){
-    lb.classList.remove('open');
-    lb.setAttribute('aria-hidden', 'true');
+    lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('lb-lock');
     lbImg.removeAttribute('src');
     if (lbLastFocus && lbLastFocus.focus) lbLastFocus.focus();
   }
-
   allPfItems.forEach(function(item){
     item.addEventListener('click', function(){ lbOpen(item); });
     item.addEventListener('keydown', function(e){
       if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); lbOpen(item); }
     });
   });
-
   document.getElementById('lbClose').addEventListener('click', lbCloseFn);
   document.getElementById('lbPrev').addEventListener('click', function(){ lbShow(lbIndex - 1); });
   document.getElementById('lbNext').addEventListener('click', function(){ lbShow(lbIndex + 1); });
@@ -1150,9 +1513,7 @@
       var d = pfData(lbCurrentItem);
       setWorkType(d.tip);
       var msgEl = document.getElementById('f-msg');
-      if (!msgEl.value.trim()){
-        msgEl.value = 'Aș dori o ofertă pentru o lucrare similară cu „' + d.title + '” din portofoliu.';
-      }
+      if (!msgEl.value.trim()) msgEl.value = 'Aș dori o ofertă pentru o lucrare similară cu „' + d.title + '” din portofoliu.';
     }
     lbCloseFn();
   });
@@ -1164,7 +1525,6 @@
     else if (e.key === 'ArrowLeft') lbShow(lbIndex - 1);
     else if (e.key === 'ArrowRight') lbShow(lbIndex + 1);
   });
-
   var touchX = null;
   lb.addEventListener('touchstart', function(e){ touchX = e.changedTouches[0].clientX; }, {passive:true});
   lb.addEventListener('touchend', function(e){
@@ -1173,13 +1533,6 @@
     if (Math.abs(dx) > 48) lbShow(lbIndex + (dx < 0 ? 1 : -1));
     touchX = null;
   }, {passive:true});
-
-  // Service cards prefill the work type
-  document.querySelectorAll('.svc [data-tip]').forEach(function(link){
-    link.addEventListener('click', function(){
-      setWorkType(this.getAttribute('data-tip'));
-    });
-  });
 })();
 </script>
 </body>

@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ro">
+<html lang="ro" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark light" />
 <meta name="robots" content="index, follow" />
 <title>Scări metalice Timișoara — Vang central, lateral, trepte lemn | Niponn</title>
 <meta name="description" content="Scări metalice la comandă în Timișoara: structură pe vang central sau lateral, scări interioare cu trepte din lemn, scări exterioare și de acces. Hala proprie." />
@@ -22,6 +22,15 @@
 <meta name="twitter:title" content="Scări metalice Timișoara — Vang central, lateral, trepte lemn | Niponn" />
 <meta name="twitter:description" content="Scări metalice la comandă în Timișoara: structură pe vang central sau lateral, scări interioare cu trepte din lemn, scări exterioare și de acces. Hala proprie." />
 <meta name="twitter:image" content="https://www.niponngeneralcompany.com/images/interior/scari/S2.jpg" />
+
+<script>
+(function(){
+  try {
+    var saved = localStorage.getItem('niponn_theme');
+    if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+  } catch(e){}
+})();
+</script>
 
 <script type="application/ld+json">
 {
@@ -110,7 +119,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -142,6 +151,10 @@
     </nav>
 
     <div class="topbar-actions">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Schimbă stilul vizual: Showroom nocturn sau Arhitectural luminos" title="Schimbă stilul vizual">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="tlabel" id="themeLabel">Luminos</span>
+      </button>
       <a class="btn btn-gold btn-sm" href="index.html#oferta">Cere ofertă</a>
       <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Deschide meniul">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
@@ -420,6 +433,23 @@
 
 <script>
 (function(){
+  var themeBtn = document.getElementById('themeToggle');
+  var themeLabel = document.getElementById('themeLabel');
+  function syncThemeUI(){
+    var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+    if (themeLabel) themeLabel.textContent = cur === 'dark' ? 'Luminos' : 'Showroom';
+  }
+  syncThemeUI();
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function(){
+      var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('niponn_theme', next); } catch(e){}
+      syncThemeUI();
+    });
+  }
+
   var t = document.getElementById('menuToggle');
   var m = document.getElementById('mobileNav');
   if (t && m) {
