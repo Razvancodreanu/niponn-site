@@ -1,0 +1,5 @@
+Contact: https://www.niponngeneralcompany.com/#oferta
+Contact: tel:+40743516823
+Expires: 2027-12-30T23:59:59.000Z
+Preferred-Languages: ro, en
+Canonical: https://www.niponngeneralcompany.com/.well-known/security.txt

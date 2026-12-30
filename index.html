@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark light" />
 <meta name="robots" content="index, follow" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>Confecții metalice Timișoara — Porți, Balustrade, Scări | Niponn</title>
 <meta name="description" content="Confecții metalice la comandă în Timișoara (hala proprie, Calea Șagului): porți, garduri, balustrade, scări, structuri metalice și sudură. Cere ofertă gratuită." />
 <link rel="canonical" href="https://www.niponngeneralcompany.com/" />
@@ -57,7 +59,6 @@
       "image": "https://www.niponngeneralcompany.com/images/exterior/case/C29.jpg",
       "description": "Confecții metalice la comandă în Timișoara și județul Timiș, executate în hala proprie din zona Calea Șagului: porți metalice și garduri, balustrade interioare și exterioare, scări metalice, structuri metalice, mobilier unicat și sudură de precizie.",
       "telephone": "+40743516823",
-      "email": "west_flo70@yahoo.com",
       "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
@@ -609,7 +610,7 @@
     </nav>
     <div class="mobile-nav-cta">
       <a class="btn btn-ghost btn-sm" href="tel:+40743516823">Sună acum</a>
-      <a class="btn btn-wa btn-sm" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
   </div>
 </header>
@@ -1113,8 +1114,8 @@
             <a class="btn btn-ghost btn-sm" href="tel:+40743516823">Sună</a>
           </div>
           <div class="contact-line">
-            <div><span class="k">Email</span><a href="mailto:west_flo70@yahoo.com">west_flo70@yahoo.com</a></div>
-            <a class="btn btn-ghost btn-sm" href="mailto:west_flo70@yahoo.com">Scrie</a>
+            <div><span class="k">Email</span><a class="js-mail" data-u="west_flo70" data-d="yahoo.com" href="#oferta">west_flo70 [at] yahoo.com</a></div>
+            <a class="btn btn-ghost btn-sm js-mail-btn" data-u="west_flo70" data-d="yahoo.com" href="#oferta">Scrie</a>
           </div>
           <div class="contact-line">
             <div><span class="k">Hala de producție</span><span style="font-weight:700">Timișoara, Calea Șagului (vis-a-vis de Shopping City)</span></div>
@@ -1188,7 +1189,7 @@
         <p>Sună-ne direct la <a href="tel:+40743516823" style="font-weight:700;color:#ebd077">0743 516 823</a> sau trimite o poză pe WhatsApp. Lucrăm în hala proprie din Timișoara, zona Calea Șagului (vis-a-vis de Shopping City).</p>
         <div class="cta-row">
           <a class="btn btn-gold" href="#oferta">Configurează oferta</a>
-          <a class="btn btn-wa" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener">Scrie-ne pe WhatsApp</a>
+          <a class="btn btn-wa" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener noreferrer">Scrie-ne pe WhatsApp</a>
         </div>
       </div>
     </div>
@@ -1229,18 +1230,27 @@
       <a href="ghid-protectie-anticoroziva-metal.html">Ghid protecție rugină</a>
     </nav>
     <p>Confecții metalice în Timișoara · Hală proprie: Calea Șagului (vis-a-vis de Shopping City) · Tel. <a href="tel:+40743516823">0743 516 823</a></p>
-    <p style="margin-top:6px">Program: Luni – Vineri · 09:00 – 17:00 · <a href="mailto:west_flo70@yahoo.com">west_flo70@yahoo.com</a> · Timișoara și județul Timiș</p>
+    <p style="margin-top:6px">Program: Luni – Vineri · 09:00 – 17:00 · <a class="js-mail" data-u="west_flo70" data-d="yahoo.com" href="#oferta">Contact email</a> · Timișoara și județul Timiș</p>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener" aria-label="Scrie-ne pe WhatsApp">
+<a class="wa-float" href="https://wa.me/40743516823?text=Salut!%20Sunt%20interesat%20de%20o%20lucrare%20metalic%C4%83." target="_blank" rel="noopener noreferrer" aria-label="Scrie-ne pe WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C8.84 3 3 8.83 3 16c0 2.3.6 4.54 1.74 6.52L3 29l6.65-1.74A12.94 12.94 0 0 0 16.01 29C23.17 29 29 23.17 29 16S23.17 3 16.01 3zm0 23.62c-2.06 0-4.08-.56-5.84-1.61l-.42-.25-3.95 1.03 1.05-3.85-.27-.44A10.56 10.56 0 0 1 5.38 16c0-5.86 4.77-10.63 10.63-10.63S26.64 10.14 26.64 16 21.87 26.62 16.01 26.62zm5.83-7.96c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
 </a>
 
 <script>
 (function(){
   var PHONE_WA = '40743516823';
-  var EMAIL = 'west_flo70@yahoo.com';
+  var EMAIL = ['west_flo70', 'yahoo.com'].join('@');
+
+  // Hydrate anti-spam email links for real browsers
+  document.querySelectorAll('.js-mail, .js-mail-btn').forEach(function(el){
+    var u = el.getAttribute('data-u'), d = el.getAttribute('data-d');
+    if (!u || !d) return;
+    var addr = u + '@' + d;
+    el.setAttribute('href', 'mailto:' + addr);
+    if (el.classList.contains('js-mail')) el.textContent = addr;
+  });
 
   // 1. Dual Theme Switcher (Dark Showroom <-> Architectural Light)
   var themeBtn = document.getElementById('themeToggle');
