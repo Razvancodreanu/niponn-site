@@ -294,6 +294,11 @@
   .pf .zoom{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(10,10,12,.72);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;backdrop-filter:blur(4px);opacity:.9;transition:opacity .15s ease,transform .15s ease}
   .pf:hover .zoom,.pf:focus-visible .zoom{opacity:1;transform:scale(1.08)}
   .pf-hint{font-size:13.5px;color:var(--ink3);font-weight:600;margin-top:10px}
+  .pf-more-bar{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow-sm)}
+  .pf-more-bar p{font-size:14.5px;color:var(--ink2);font-weight:600;margin-bottom:12px}
+  .pf-more-links{display:flex;flex-wrap:wrap;gap:8px}
+  .pf-more-links a{text-decoration:none;font-size:13.5px;font-weight:700;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line2);background:var(--bg);color:var(--ink);transition:border-color .15s ease,color .15s ease}
+  .pf-more-links a:hover{border-color:var(--gold);color:var(--gold)}
 
   /* Lightbox */
   .lb{position:fixed;inset:0;z-index:200;background:rgba(8,8,10,.95);display:none;flex-direction:column;padding:14px 14px calc(14px + var(--bottom-pad))}
@@ -663,6 +668,19 @@
           <span class="zoom" aria-hidden="true">⤢</span>
           <figcaption>Panou forjat executat în hală<small>Detalii lucrate atent în atelierul nostru</small></figcaption>
         </figure>
+      </div>
+
+      <div class="pf-more-bar" aria-label="Galerii complete pe categorii">
+        <p>Vrei să vezi mai multe lucrări? Avem peste 560 de fotografii reale organizate pe categorii:</p>
+        <div class="pf-more-links">
+          <a href="porti.html#lucrari">Porți &amp; Garduri (93 poze) →</a>
+          <a href="balustrade-exterioare.html#lucrari">Balustrade exterioare (67) →</a>
+          <a href="balustrade-interioare.html#lucrari">Balustrade interioare (109) →</a>
+          <a href="scari.html#lucrari">Scări metalice (41) →</a>
+          <a href="structuri-metalice-exterioare.html#lucrari">Structuri metalice (121) →</a>
+          <a href="despre.html#lucrari">Din hala noastră (100) →</a>
+          <a href="reparatii.html#lucrari">Reparații &amp; Sudură (34) →</a>
+        </div>
       </div>
     </div>
   </section>
